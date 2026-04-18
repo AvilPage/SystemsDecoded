@@ -1,0 +1,132 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Systems Decoded — Volume 1: Microbiome",
+    "section": "",
+    "text": "Preface\nSystems Decoded — Volume 1: Microbiome follows the path from biological sample to user-facing report.\nThis volume is built around Raw Reads, a chapter about how a microbiome product comes together across sample logistics, wet-lab operations, sequencing, bioinformatics, interpretation, and product delivery.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "index.html#in-this-volume",
+    "href": "index.html#in-this-volume",
+    "title": "Systems Decoded — Volume 1: Microbiome",
+    "section": "In this volume",
+    "text": "In this volume\n\nChapter 1 — Lab to app: the main narrative arc from intake to report delivery.\nResources: production notes and editorial checkpoints for continued development.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "index.html#why-this-volume-matters",
+    "href": "index.html#why-this-volume-matters",
+    "title": "Systems Decoded — Volume 1: Microbiome",
+    "section": "Why this volume matters",
+    "text": "Why this volume matters\nMicrobiome products can look simple from the outside, but each result depends on chain-of-custody, quality controls, turnaround-time management, analytical decisions, and communication design.\nThe goal of this volume is to make that invisible system legible.",
+    "crumbs": [
+      "Preface"
+    ]
+  },
+  {
+    "objectID": "ch1-lab.html",
+    "href": "ch1-lab.html",
+    "title": "1  Chapter 1: Raw Reads — From Wet Lab to Web App",
+    "section": "",
+    "text": "1.1 Episode promise\nBy the end of this chapter, readers understand how a microbiome sample moves through real lab work, data processing, and report generation before appearing as a readable result in a web app.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Chapter 1: Raw Reads — From Wet Lab to Web App</span>"
+    ]
+  },
+  {
+    "objectID": "ch1-lab.html#hook",
+    "href": "ch1-lab.html#hook",
+    "title": "1  Chapter 1: Raw Reads — From Wet Lab to Web App",
+    "section": "1.2 Hook",
+    "text": "1.2 Hook\nA tiny sample tube lands on a lab bench.\nTo most people, it looks ordinary. But inside that tube is a biological fingerprint, and a chain of decisions that can change what someone eats, how they train, and how they think about their health.\nWe follow that chain from first touch in the wet lab to final click in the browser.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Chapter 1: Raw Reads — From Wet Lab to Web App</span>"
+    ]
+  },
+  {
+    "objectID": "ch1-lab.html#act-1-setup-the-wet-lab-reality",
+    "href": "ch1-lab.html#act-1-setup-the-wet-lab-reality",
+    "title": "1  Chapter 1: Raw Reads — From Wet Lab to Web App",
+    "section": "1.3 Act 1 — Setup: The wet lab reality",
+    "text": "1.3 Act 1 — Setup: The wet lab reality\nThe day starts with check-in, labeling, and strict handling steps that are easy to overlook but impossible to skip. Before any science can happen, there is process discipline: sample identity, contamination control, timing, and repeatability.\nIn this world, quality is built before analysis begins. Team members move through prep routines that look procedural on the surface, but each step protects the integrity of everything downstream.\nThe question driving this act is simple: what has to go right in the physical lab so digital outputs can later be trusted?\n\n1.3.1 Development notes\n\nSample collection tube\nPreservative\nOther collection-kit components\nLogistics and turnaround time\nDNA extraction\nAutomation and scalability\nSequencing on long-read platforms\nBioinformatics pipeline infographic\nInterpretation, reporting, and validation",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Chapter 1: Raw Reads — From Wet Lab to Web App</span>"
+    ]
+  },
+  {
+    "objectID": "ch1-lab.html#act-2-discovery-from-material-to-data",
+    "href": "ch1-lab.html#act-2-discovery-from-material-to-data",
+    "title": "1  Chapter 1: Raw Reads — From Wet Lab to Web App",
+    "section": "1.4 Act 2 — Discovery: From material to data",
+    "text": "1.4 Act 2 — Discovery: From material to data\nOnce prep is complete, biology becomes signals, and signals become files. This is where the story crosses a threshold: the sample is no longer just physical matter, it is now interpretable data.\nBut this is not a straight line. There are checks, failed runs, retries, and interpretation choices. Behind each clean chart in a final report is a less visible layer of judgment: what to filter, what to flag, what to treat as noise, and what to surface as meaningful.\nThis act reveals the tension between complexity and clarity. The system must preserve scientific nuance while preparing information that a non-specialist can actually use.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Chapter 1: Raw Reads — From Wet Lab to Web App</span>"
+    ]
+  },
+  {
+    "objectID": "ch1-lab.html#act-3-resolution-from-data-to-report",
+    "href": "ch1-lab.html#act-3-resolution-from-data-to-report",
+    "title": "1  Chapter 1: Raw Reads — From Wet Lab to Web App",
+    "section": "1.5 Act 3 — Resolution: From data to report",
+    "text": "1.5 Act 3 — Resolution: From data to report\nThe pipeline converges in product form: a report that translates technical output into readable insights. Engineers and science teams align on structure, language, and thresholds so the report is both understandable and responsible.\nThe web app is not just a display layer. It is the final interpretation surface where lab quality, analysis logic, and communication design meet the user.\nWhat looked like a simple dashboard now reads differently: each metric reflects many upstream decisions, controls, and trade-offs.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Chapter 1: Raw Reads — From Wet Lab to Web App</span>"
+    ]
+  },
+  {
+    "objectID": "ch1-lab.html#close",
+    "href": "ch1-lab.html#close",
+    "title": "1  Chapter 1: Raw Reads — From Wet Lab to Web App",
+    "section": "1.6 Close",
+    "text": "1.6 Close\nFrom wet lab gloves to web UI components, this workflow is one continuous story of trust.\nThe chapter closes on a simple idea: useful health technology is not built in one place. It is built across benches, pipelines, and product teams, one verified step at a time.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Chapter 1: Raw Reads — From Wet Lab to Web App</span>"
+    ]
+  },
+  {
+    "objectID": "ch1-lab.html#fact-check-notes",
+    "href": "ch1-lab.html#fact-check-notes",
+    "title": "1  Chapter 1: Raw Reads — From Wet Lab to Web App",
+    "section": "1.7 Fact-check notes",
+    "text": "1.7 Fact-check notes\n\nTypical microbiome processing workflows include sample intake, controlled lab prep, sequencing, computational analysis, and user-facing report generation. \nContamination control and chain-of-custody practices materially affect downstream data reliability. \nFailed runs and reruns are a normal part of real-world lab and data pipelines. \nFiltering and thresholding choices can change how end users interpret microbiome findings. \nReport UX decisions influence user trust and comprehension of scientific uncertainty. \nCross-functional collaboration between lab, bioinformatics, and product teams is required for production-grade reports. \nTurnaround time constraints affect both lab operations and report delivery expectations. \nClear plain-language explanations improve user actionability compared with raw technical output alone.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Chapter 1: Raw Reads — From Wet Lab to Web App</span>"
+    ]
+  },
+  {
+    "objectID": "resources.html",
+    "href": "resources.html",
+    "title": "2  Resources",
+    "section": "",
+    "text": "2.1 Production checklist",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Resources</span>"
+    ]
+  },
+  {
+    "objectID": "resources.html#production-checklist",
+    "href": "resources.html#production-checklist",
+    "title": "2  Resources",
+    "section": "",
+    "text": "Create a trailer.\nCreate shorts for Instagram and YouTube.\nCreate blog posts.\nCreate marketing Instagram posts.\nUpload to YouTube with timestamps.\nUpload the main details to IMDb.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Resources</span>"
+    ]
+  },
+  {
+    "objectID": "resources.html#editorial-backlog",
+    "href": "resources.html#editorial-backlog",
+    "title": "2  Resources",
+    "section": "2.2 Editorial backlog",
+    "text": "2.2 Editorial backlog\n\nAdd citations for each fact-check note in Chapter 1.\nCapture visuals for sequencing hardware and lab workflows.\nConvert pipeline notes into a polished infographic.\nExpand the interpretation section with concrete report examples.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Resources</span>"
+    ]
+  }
+]

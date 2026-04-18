@@ -1,0 +1,28 @@
+:root {
+  --sd-accent: #2b6cb0;
+  --sd-ink: #1a202c;
+  --sd-muted: #4a5568;
+}
+
+.quarto-title-block .title,
+h1,
+h2,
+h3 {
+  color: var(--sd-ink);
+}
+
+.quarto-title-block .subtitle,
+.quarto-title-block .description,
+p,
+li {
+  color: var(--sd-muted);
+}
+
+a {
+  color: var(--sd-accent);
+}
+
+.callout.callout-style-default {
+  border-left-color: var(--sd-accent);
+}
+
