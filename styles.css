@@ -26,3 +26,60 @@ a {
   border-left-color: var(--sd-accent);
 }
 
+/* Homepage-style top nav for book pages (injected via include-before-body). */
+.nav-sidebar #quarto-content > #quarto-sidebar,
+.nav-sidebar #quarto-content > #quarto-margin-sidebar,
+.nav-sidebar #quarto-content > main.content {
+  padding-top: 0 !important;
+}
+
+.nav-sidebar main.content .sd-volume-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+  background-color: #212529;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+  margin-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18);
+}
+
+.nav-sidebar main.content .sd-volume-navbar .navbar-container {
+  min-height: 56px;
+}
+
+.nav-sidebar main.content .sd-volume-navbar .navbar-brand {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.nav-sidebar main.content .sd-volume-navbar .nav-link {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.nav-sidebar main.content .sd-volume-navbar .nav-link,
+.nav-sidebar main.content .sd-volume-navbar .navbar-brand,
+.nav-sidebar main.content .sd-volume-navbar .dropdown-toggle {
+  color: #f8f9fa;
+}
+
+.nav-sidebar main.content .sd-volume-navbar .nav-link:hover,
+.nav-sidebar main.content .sd-volume-navbar .dropdown-item:hover {
+  color: #ffffff;
+}
+
+.nav-sidebar main.content .sd-volume-navbar .dropdown-menu {
+  margin-top: 0.35rem;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 991.98px) {
+  .nav-sidebar main.content .sd-volume-navbar .nav-link {
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+}
+
