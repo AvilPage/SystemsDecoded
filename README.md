@@ -29,14 +29,8 @@ SystemsDecoded/
 - ** 2 — Mutual Funds Decoded**
   - *Mutual Funds: Behind the scenes*
 
-## Rendering
+## Rendering locally
 
-Render each volume from its own folder:
-
-```bash
-cd /Users/anand/projects/AvilPage/SystemsDecoded/microbiome && quarto render
-cd /Users/anand/projects/AvilPage/SystemsDecoded/mutual-funds && quarto render
+```commandline
+just run
 ```
-
-The original `episode-*` folders remain in the repository as source notes during the transition to the volume-based publishing structure.
-
