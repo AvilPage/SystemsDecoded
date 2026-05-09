@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>1&nbsp; Chapter 1: Raw Reads — From Wet Lab to Web App – Systems Decoded — Volume 1: Microbiome</title>
+<title>1&nbsp; Sample Kit – Microbiome: From Wet Lab to Web App</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -33,7 +33,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./resources.html" rel="next">
+<link href="./wet-lab.html" rel="next">
 <link href="./index.html" rel="prev">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
@@ -41,16 +41,20 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-d0ae9245876894da5ac7e18953ecc5cc.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-7f8f88aac4f3542376d5c11b86a4c14d.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-002eb12965bb8aa62681f0ef9a88a3ba.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-36840962115eb6d5ae990fa26469945a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-2267cf2831a71c897af1909ae24f3a9a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-36840962115eb6d5ae990fa26469945a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
-  "location": "sidebar",
+  "location": "navbar",
   "copy-button": false,
   "collapse-after": 3,
-  "panel-placement": "start",
-  "type": "textbox",
+  "panel-placement": "end",
+  "type": "overlay",
   "limit": 50,
   "keyboard-shortcut": [
     "f",
@@ -77,56 +81,286 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="../styles.css">
 </head>
 
-<body class="nav-sidebar floating quarto-light">
+<body class="nav-sidebar floating nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Microbiome: From Wet Lab to Web App</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./../"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-volumes" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Volumes</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-volumes">    
+        <li>
+    <a class="dropdown-item" href="./../microbiome/">
+ <span class="dropdown-text">1. Microbiome</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./../mutual-funds/">
+ <span class="dropdown-text">2. Mutual Funds</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
   <nav class="quarto-secondary-nav">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./ch1-lab.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Chapter 1: Raw Reads — From Wet Lab to Web App</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./sample-kit.html"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Sample Kit</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
-      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
-        <i class="bi bi-search"></i>
-      </button>
     </div>
   </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
-    <div class="pt-lg-2 mt-2 text-left sidebar-header">
-    <div class="sidebar-title mb-0 py-0">
-      <a href="./">Systems Decoded — Volume 1: Microbiome</a> 
-    </div>
-      </div>
-        <div class="mt-2 flex-shrink-0 align-items-center">
-        <div class="sidebar-search">
-        <div id="quarto-search" class="" title="Search"></div>
-        </div>
-        </div>
     <div class="sidebar-menu-container"> 
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Preface</span></a>
+ <span class="menu-text">Introduction</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./ch1-lab.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Chapter 1: Raw Reads — From Wet Lab to Web App</span></span></a>
+  <a href="./sample-kit.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Sample Kit</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./wet-lab.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">The Wet Lab</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch03-material-to-data.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">From Material to Data</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch04-bioinformatics-pipeline.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">The Bioinformatics Pipeline</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./master-db.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">5</span>&nbsp; <span class="chapter-title">Master Database</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch06-data-to-report.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">6</span>&nbsp; <span class="chapter-title">From Data to Report</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch07-web-app-interpretation.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">7</span>&nbsp; <span class="chapter-title">The Web App</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./ch08-system-of-trust.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">8</span>&nbsp; <span class="chapter-title">Continuous System of Trust</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./resources.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Resources</span></span></a>
+ <span class="menu-text"><span class="chapter-number">9</span>&nbsp; <span class="chapter-title">Resources</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -140,58 +374,29 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar"><div class="quarto-margin-header"><div class="margin-header-item">
+<p><a class="sd-book-cover-link" href="images/mb.png" aria-label="Open Microbiome book cover"> <img class="sd-book-cover" src="images/mb.png" alt="Microbiome: From Wet Lab to Web App book cover"> </a></p>
+</div></div>
         <nav id="TOC" role="doc-toc" class="toc-active">
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#episode-promise" id="toc-episode-promise" class="nav-link active" data-scroll-target="#episode-promise"><span class="header-section-number">1.1</span> Episode promise</a></li>
-  <li><a href="#hook" id="toc-hook" class="nav-link" data-scroll-target="#hook"><span class="header-section-number">1.2</span> Hook</a></li>
-  <li><a href="#act-1-setup-the-wet-lab-reality" id="toc-act-1-setup-the-wet-lab-reality" class="nav-link" data-scroll-target="#act-1-setup-the-wet-lab-reality"><span class="header-section-number">1.3</span> Act 1 — Setup: The wet lab reality</a>
-  <ul class="collapse">
-  <li><a href="#development-notes" id="toc-development-notes" class="nav-link" data-scroll-target="#development-notes"><span class="header-section-number">1.3.1</span> Development notes</a></li>
-  </ul></li>
-  <li><a href="#act-2-discovery-from-material-to-data" id="toc-act-2-discovery-from-material-to-data" class="nav-link" data-scroll-target="#act-2-discovery-from-material-to-data"><span class="header-section-number">1.4</span> Act 2 — Discovery: From material to data</a></li>
-  <li><a href="#act-3-resolution-from-data-to-report" id="toc-act-3-resolution-from-data-to-report" class="nav-link" data-scroll-target="#act-3-resolution-from-data-to-report"><span class="header-section-number">1.5</span> Act 3 — Resolution: From data to report</a></li>
-  <li><a href="#close" id="toc-close" class="nav-link" data-scroll-target="#close"><span class="header-section-number">1.6</span> Close</a></li>
-  <li><a href="#fact-check-notes" id="toc-fact-check-notes" class="nav-link" data-scroll-target="#fact-check-notes"><span class="header-section-number">1.7</span> Fact-check notes</a></li>
+  <li><a href="#the-collection-tube" id="toc-the-collection-tube" class="nav-link active" data-scroll-target="#the-collection-tube"><span class="header-section-number">1.1</span> The collection tube</a></li>
+  <li><a href="#preservative-and-stability" id="toc-preservative-and-stability" class="nav-link" data-scroll-target="#preservative-and-stability"><span class="header-section-number">1.2</span> Preservative and stability</a></li>
+  <li><a href="#kit-components-and-instructions" id="toc-kit-components-and-instructions" class="nav-link" data-scroll-target="#kit-components-and-instructions"><span class="header-section-number">1.3</span> Kit components and instructions</a></li>
+  <li><a href="#logistics-and-turnaround-time" id="toc-logistics-and-turnaround-time" class="nav-link" data-scroll-target="#logistics-and-turnaround-time"><span class="header-section-number">1.4</span> Logistics and turnaround time</a></li>
+  <li><a href="#chain-of-custody" id="toc-chain-of-custody" class="nav-link" data-scroll-target="#chain-of-custody"><span class="header-section-number">1.5</span> Chain of custody</a></li>
+  <li><a href="#chapter-close" id="toc-chapter-close" class="nav-link" data-scroll-target="#chapter-close"><span class="header-section-number">1.6</span> Chapter close</a></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
-<nav class="navbar navbar-expand-lg sd-volume-navbar" data-bs-theme="dark">
-  <div class="navbar-container container-fluid">
-    <div class="navbar-brand-container mx-auto">
-      <a class="navbar-brand" href="../">
-        <span class="navbar-title">Systems Decoded</span>
-      </a>
-    </div>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#systemsDecodedVolumeNavbar" aria-controls="systemsDecodedVolumeNavbar" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="systemsDecodedVolumeNavbar">
-      <ul class="navbar-nav navbar-nav-scroll me-auto">
-        <li class="nav-item">
-          <a class="nav-link" href="../"><span class="menu-text">Home</span></a>
-        </li>
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" id="nav-menu-volumes" role="link" data-bs-toggle="dropdown" aria-expanded="false"><span class="menu-text">Volumes</span></a>
-          <ul class="dropdown-menu" aria-labelledby="nav-menu-volumes">
-            <li><a class="dropdown-item" href="../microbiome/"><span class="dropdown-text">1. Microbiome</span></a></li>
-            <li><a class="dropdown-item" href="../mutual-funds/"><span class="dropdown-text">2. Mutual Funds</span></a></li>
-          </ul>
-        </li>
-      </ul>
-      <div class="quarto-navbar-tools"></div>
-    </div>
-  </div>
-</nav>
 
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Chapter 1: Raw Reads — From Wet Lab to Web App</span></h1>
+<h1 class="title"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Sample Kit</span></h1>
 </div>
 
 
@@ -208,65 +413,43 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="episode-promise" class="level2" data-number="1.1">
-<h2 data-number="1.1" class="anchored" data-anchor-id="episode-promise"><span class="header-section-number">1.1</span> Episode promise</h2>
-<p>By the end of this chapter, readers understand how a microbiome sample moves through real lab work, data processing, and report generation before appearing as a readable result in a web app.</p>
+<p>The microbiome journey begins before the lab receives anything.</p>
+<p>It starts with a kit that has to make a messy biological task feel manageable for a non-specialist at home. The kit is a product, but it is also the first control point in the scientific workflow. If the collection experience is confusing, if the sample is unstable, or if the return process fails, every downstream system inherits the problem.</p>
+<p>The sample kit is where trust begins.</p>
+<section id="the-collection-tube" class="level2" data-number="1.1">
+<h2 data-number="1.1" class="anchored" data-anchor-id="the-collection-tube"><span class="header-section-number">1.1</span> The collection tube</h2>
+<p>The collection tube looks ordinary, but it carries several jobs at once. It must be easy enough for a user to handle, strong enough to survive shipping, and compatible with the lab process that follows. The tube is also part of the identity system: once labeled or barcoded, it becomes the physical anchor for the sample’s chain of custody.</p>
+<p>A good tube design reduces ambiguity. The user should know where the sample goes, how much is enough, when the container is closed, and what must happen next. In a production system, these details are not cosmetic. They reduce invalid samples, support lab intake, and protect turnaround time.</p>
 </section>
-<section id="hook" class="level2" data-number="1.2">
-<h2 data-number="1.2" class="anchored" data-anchor-id="hook"><span class="header-section-number">1.2</span> Hook</h2>
-<p>A tiny sample tube lands on a lab bench.</p>
-<p>To most people, it looks ordinary. But inside that tube is a biological fingerprint, and a chain of decisions that can change what someone eats, how they train, and how they think about their health.</p>
-<p>We follow that chain from first touch in the wet lab to final click in the browser.</p>
+<section id="preservative-and-stability" class="level2" data-number="1.2">
+<h2 data-number="1.2" class="anchored" data-anchor-id="preservative-and-stability"><span class="header-section-number">1.2</span> Preservative and stability</h2>
+<p>Microbiome testing depends on preserving biological material long enough for analysis. A sample may sit in a mailbox, a courier bag, or a receiving queue before it reaches controlled lab conditions. The preservative is part of the bridge between home collection and laboratory processing.</p>
+<p>This bridge has to handle real-world variation. Users collect samples at different times, in different environments, and with different levels of care. The system cannot assume perfect behavior. It has to be designed around recoverable mistakes and clearly marked failure conditions.</p>
 </section>
-<section id="act-1-setup-the-wet-lab-reality" class="level2" data-number="1.3">
-<h2 data-number="1.3" class="anchored" data-anchor-id="act-1-setup-the-wet-lab-reality"><span class="header-section-number">1.3</span> Act 1 — Setup: The wet lab reality</h2>
-<p>The day starts with check-in, labeling, and strict handling steps that are easy to overlook but impossible to skip. Before any science can happen, there is process discipline: sample identity, contamination control, timing, and repeatability.</p>
-<p>In this world, quality is built before analysis begins. Team members move through prep routines that look procedural on the surface, but each step protects the integrity of everything downstream.</p>
-<p>The question driving this act is simple: what has to go right in the physical lab so digital outputs can later be trusted?</p>
-<section id="development-notes" class="level3" data-number="1.3.1">
-<h3 data-number="1.3.1" class="anchored" data-anchor-id="development-notes"><span class="header-section-number">1.3.1</span> Development notes</h3>
+<section id="kit-components-and-instructions" class="level2" data-number="1.3">
+<h2 data-number="1.3" class="anchored" data-anchor-id="kit-components-and-instructions"><span class="header-section-number">1.3</span> Kit components and instructions</h2>
+<p>The kit includes more than a container. It needs instructions, packaging, return materials, identifiers, and often a way to register the kit before or after collection. Each component should answer a specific operational question:</p>
 <ul>
-<li>Sample collection tube</li>
-<li>Preservative</li>
-<li>Other collection-kit components</li>
-<li>Logistics and turnaround time</li>
-<li>DNA extraction</li>
-<li>Automation and scalability</li>
-<li>Sequencing on long-read platforms</li>
-<li>Bioinformatics pipeline infographic</li>
-<li>Interpretation, reporting, and validation</li>
+<li>What does the user need to do?</li>
+<li>How does the system know whose sample this is?</li>
+<li>How does the lab know whether the sample is valid?</li>
+<li>How does the sample move safely from home to intake?</li>
 </ul>
+<p>The best instructions do not merely describe steps. They reduce hesitation. They make the correct path feel obvious, and they make common mistakes easier to avoid.</p>
 </section>
+<section id="logistics-and-turnaround-time" class="level2" data-number="1.4">
+<h2 data-number="1.4" class="anchored" data-anchor-id="logistics-and-turnaround-time"><span class="header-section-number">1.4</span> Logistics and turnaround time</h2>
+<p>Once the kit leaves the user’s hands, the test enters a logistics system. Shipping speed, return labels, weekend delays, lab receiving hours, and intake queues all affect the user’s eventual experience.</p>
+<p>Turnaround time is not just a customer-support promise. It is a system constraint. If the business promises results in a certain number of days, the lab, data pipeline, report generation process, and support team all have to operate within that expectation.</p>
 </section>
-<section id="act-2-discovery-from-material-to-data" class="level2" data-number="1.4">
-<h2 data-number="1.4" class="anchored" data-anchor-id="act-2-discovery-from-material-to-data"><span class="header-section-number">1.4</span> Act 2 — Discovery: From material to data</h2>
-<p>Once prep is complete, biology becomes signals, and signals become files. This is where the story crosses a threshold: the sample is no longer just physical matter, it is now interpretable data.</p>
-<p>But this is not a straight line. There are checks, failed runs, retries, and interpretation choices. Behind each clean chart in a final report is a less visible layer of judgment: what to filter, what to flag, what to treat as noise, and what to surface as meaningful.</p>
-<p>This act reveals the tension between complexity and clarity. The system must preserve scientific nuance while preparing information that a non-specialist can actually use.</p>
+<section id="chain-of-custody" class="level2" data-number="1.5">
+<h2 data-number="1.5" class="anchored" data-anchor-id="chain-of-custody"><span class="header-section-number">1.5</span> Chain of custody</h2>
+<p>The sample must remain identifiable and traceable without exposing unnecessary personal information. That requires a chain-of-custody design: identifiers on the kit, registration records, lab intake scans, processing timestamps, and status changes that connect the physical sample to its digital record.</p>
+<p>When this works, users see a simple status update. Behind that update is a record that lets the team answer harder questions: where is the sample, when was it received, what process step is it in, and whether anything unusual happened.</p>
 </section>
-<section id="act-3-resolution-from-data-to-report" class="level2" data-number="1.5">
-<h2 data-number="1.5" class="anchored" data-anchor-id="act-3-resolution-from-data-to-report"><span class="header-section-number">1.5</span> Act 3 — Resolution: From data to report</h2>
-<p>The pipeline converges in product form: a report that translates technical output into readable insights. Engineers and science teams align on structure, language, and thresholds so the report is both understandable and responsible.</p>
-<p>The web app is not just a display layer. It is the final interpretation surface where lab quality, analysis logic, and communication design meet the user.</p>
-<p>What looked like a simple dashboard now reads differently: each metric reflects many upstream decisions, controls, and trade-offs.</p>
-</section>
-<section id="close" class="level2" data-number="1.6">
-<h2 data-number="1.6" class="anchored" data-anchor-id="close"><span class="header-section-number">1.6</span> Close</h2>
-<p>From wet lab gloves to web UI components, this workflow is one continuous story of trust.</p>
-<p>The chapter closes on a simple idea: useful health technology is not built in one place. It is built across benches, pipelines, and product teams, one verified step at a time.</p>
-</section>
-<section id="fact-check-notes" class="level2" data-number="1.7">
-<h2 data-number="1.7" class="anchored" data-anchor-id="fact-check-notes"><span class="header-section-number">1.7</span> Fact-check notes</h2>
-<ul>
-<li>Typical microbiome processing workflows include sample intake, controlled lab prep, sequencing, computational analysis, and user-facing report generation. <!-- needs-source --></li>
-<li>Contamination control and chain-of-custody practices materially affect downstream data reliability. <!-- needs-source --></li>
-<li>Failed runs and reruns are a normal part of real-world lab and data pipelines. <!-- needs-source --></li>
-<li>Filtering and thresholding choices can change how end users interpret microbiome findings. <!-- needs-source --></li>
-<li>Report UX decisions influence user trust and comprehension of scientific uncertainty. <!-- needs-source --></li>
-<li>Cross-functional collaboration between lab, bioinformatics, and product teams is required for production-grade reports. <!-- needs-source --></li>
-<li>Turnaround time constraints affect both lab operations and report delivery expectations. <!-- needs-source --></li>
-<li>Clear plain-language explanations improve user actionability compared with raw technical output alone. <!-- needs-source --></li>
-</ul>
+<section id="chapter-close" class="level2" data-number="1.6">
+<h2 data-number="1.6" class="anchored" data-anchor-id="chapter-close"><span class="header-section-number">1.6</span> Chapter close</h2>
+<p>The kit is the user’s first interaction with the microbiome system. It also sets the quality boundary for everything that follows. A clean report starts with a collection experience that is simple for the user and precise enough for the lab.</p>
 
 
 </section>
@@ -274,6 +457,19 @@ ul.task-list li input[type="checkbox"] {
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
     const anchorJS = new window.AnchorJS();
     anchorJS.options = {
@@ -674,13 +870,13 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <nav class="page-navigation">
   <div class="nav-page nav-page-previous">
-      <a href="./index.html" class="pagination-link" aria-label="Preface">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Preface</span>
+      <a href="./index.html" class="pagination-link" aria-label="Introduction">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Introduction</span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./resources.html" class="pagination-link" aria-label="Resources">
-        <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Resources</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./wet-lab.html" class="pagination-link" aria-label="The Wet Lab">
+        <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">The Wet Lab</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>

@@ -2,141 +2,621 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Systems Decoded — Volume 1: Microbiome",
+    "title": "Microbiome: From Wet Lab to Web App",
     "section": "",
-    "text": "Preface\nSystems Decoded — Volume 1: Microbiome follows the path from biological sample to user-facing report.\nThis volume is built around Raw Reads, a chapter about how a microbiome product comes together across sample logistics, wet-lab operations, sequencing, bioinformatics, interpretation, and product delivery.",
+    "text": "Introduction\nWithout much friction, a person can order a microbiome test, collect a sample at home, send it back, and later open a report on a screen. The experience can feel almost simple.\nThe system behind that simplicity is not simple.\nA microbiome test moves through packaging, user instructions, sample logistics, lab intake, DNA extraction, sequencing, bioinformatics, interpretation, report generation, and user-facing product design. Each stage depends on the one before it. Each stage also leaves room for operational judgment: what counts as a valid sample, what gets retried, what gets filtered, what gets interpreted, and what finally gets shown to a user.\nThe goal of this book is to make that invisible system legible.\nThis is not a laboratory manual and it is not medical advice. It is a systems story: how physical material becomes data, how data becomes interpretation, and how interpretation becomes a product that people can read and trust.",
     "crumbs": [
-      "Preface"
+      "Introduction"
     ]
   },
   {
-    "objectID": "index.html#in-this-volume",
-    "href": "index.html#in-this-volume",
-    "title": "Systems Decoded — Volume 1: Microbiome",
-    "section": "In this volume",
-    "text": "In this volume\n\nChapter 1 — Lab to app: the main narrative arc from intake to report delivery.\nResources: production notes and editorial checkpoints for continued development.",
+    "objectID": "index.html#how-this-book-is-organized",
+    "href": "index.html#how-this-book-is-organized",
+    "title": "Microbiome: From Wet Lab to Web App",
+    "section": "How this book is organized",
+    "text": "How this book is organized\nThe first chapters follow the physical journey of the test kit and sample. The middle chapters explain how wet-lab work turns biology into data and how computational pipelines shape that data into usable results. The later chapters move into reporting, product design, and the cross-functional trust required to make the whole system reliable.\nBy the end, the microbiome report should no longer look like a single dashboard. It should look like the final surface of a connected system.",
     "crumbs": [
-      "Preface"
+      "Introduction"
     ]
   },
   {
-    "objectID": "index.html#why-this-volume-matters",
-    "href": "index.html#why-this-volume-matters",
-    "title": "Systems Decoded — Volume 1: Microbiome",
-    "section": "Why this volume matters",
-    "text": "Why this volume matters\nMicrobiome products can look simple from the outside, but each result depends on chain-of-custody, quality controls, turnaround-time management, analytical decisions, and communication design.\nThe goal of this volume is to make that invisible system legible.",
-    "crumbs": [
-      "Preface"
-    ]
-  },
-  {
-    "objectID": "ch1-lab.html",
-    "href": "ch1-lab.html",
-    "title": "1  Chapter 1: Raw Reads — From Wet Lab to Web App",
+    "objectID": "sample-kit.html",
+    "href": "sample-kit.html",
+    "title": "1  Sample Kit",
     "section": "",
-    "text": "1.1 Episode promise\nBy the end of this chapter, readers understand how a microbiome sample moves through real lab work, data processing, and report generation before appearing as a readable result in a web app.",
+    "text": "1.1 The collection tube\nThe microbiome journey begins before the lab receives anything.\nIt starts with a kit that has to make a messy biological task feel manageable for a non-specialist at home. The kit is a product, but it is also the first control point in the scientific workflow. If the collection experience is confusing, if the sample is unstable, or if the return process fails, every downstream system inherits the problem.\nThe sample kit is where trust begins.\nThe collection tube looks ordinary, but it carries several jobs at once. It must be easy enough for a user to handle, strong enough to survive shipping, and compatible with the lab process that follows. The tube is also part of the identity system: once labeled or barcoded, it becomes the physical anchor for the sample’s chain of custody.\nA good tube design reduces ambiguity. The user should know where the sample goes, how much is enough, when the container is closed, and what must happen next. In a production system, these details are not cosmetic. They reduce invalid samples, support lab intake, and protect turnaround time.",
     "crumbs": [
-      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Chapter 1: Raw Reads — From Wet Lab to Web App</span>"
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Sample Kit</span>"
     ]
   },
   {
-    "objectID": "ch1-lab.html#hook",
-    "href": "ch1-lab.html#hook",
-    "title": "1  Chapter 1: Raw Reads — From Wet Lab to Web App",
-    "section": "1.2 Hook",
-    "text": "1.2 Hook\nA tiny sample tube lands on a lab bench.\nTo most people, it looks ordinary. But inside that tube is a biological fingerprint, and a chain of decisions that can change what someone eats, how they train, and how they think about their health.\nWe follow that chain from first touch in the wet lab to final click in the browser.",
+    "objectID": "sample-kit.html#preservative-and-stability",
+    "href": "sample-kit.html#preservative-and-stability",
+    "title": "1  Sample Kit",
+    "section": "1.2 Preservative and stability",
+    "text": "1.2 Preservative and stability\nMicrobiome testing depends on preserving biological material long enough for analysis. A sample may sit in a mailbox, a courier bag, or a receiving queue before it reaches controlled lab conditions. The preservative is part of the bridge between home collection and laboratory processing.\nThis bridge has to handle real-world variation. Users collect samples at different times, in different environments, and with different levels of care. The system cannot assume perfect behavior. It has to be designed around recoverable mistakes and clearly marked failure conditions.",
     "crumbs": [
-      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Chapter 1: Raw Reads — From Wet Lab to Web App</span>"
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Sample Kit</span>"
     ]
   },
   {
-    "objectID": "ch1-lab.html#act-1-setup-the-wet-lab-reality",
-    "href": "ch1-lab.html#act-1-setup-the-wet-lab-reality",
-    "title": "1  Chapter 1: Raw Reads — From Wet Lab to Web App",
-    "section": "1.3 Act 1 — Setup: The wet lab reality",
-    "text": "1.3 Act 1 — Setup: The wet lab reality\nThe day starts with check-in, labeling, and strict handling steps that are easy to overlook but impossible to skip. Before any science can happen, there is process discipline: sample identity, contamination control, timing, and repeatability.\nIn this world, quality is built before analysis begins. Team members move through prep routines that look procedural on the surface, but each step protects the integrity of everything downstream.\nThe question driving this act is simple: what has to go right in the physical lab so digital outputs can later be trusted?\n\n1.3.1 Development notes\n\nSample collection tube\nPreservative\nOther collection-kit components\nLogistics and turnaround time\nDNA extraction\nAutomation and scalability\nSequencing on long-read platforms\nBioinformatics pipeline infographic\nInterpretation, reporting, and validation",
+    "objectID": "sample-kit.html#kit-components-and-instructions",
+    "href": "sample-kit.html#kit-components-and-instructions",
+    "title": "1  Sample Kit",
+    "section": "1.3 Kit components and instructions",
+    "text": "1.3 Kit components and instructions\nThe kit includes more than a container. It needs instructions, packaging, return materials, identifiers, and often a way to register the kit before or after collection. Each component should answer a specific operational question:\n\nWhat does the user need to do?\nHow does the system know whose sample this is?\nHow does the lab know whether the sample is valid?\nHow does the sample move safely from home to intake?\n\nThe best instructions do not merely describe steps. They reduce hesitation. They make the correct path feel obvious, and they make common mistakes easier to avoid.",
     "crumbs": [
-      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Chapter 1: Raw Reads — From Wet Lab to Web App</span>"
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Sample Kit</span>"
     ]
   },
   {
-    "objectID": "ch1-lab.html#act-2-discovery-from-material-to-data",
-    "href": "ch1-lab.html#act-2-discovery-from-material-to-data",
-    "title": "1  Chapter 1: Raw Reads — From Wet Lab to Web App",
-    "section": "1.4 Act 2 — Discovery: From material to data",
-    "text": "1.4 Act 2 — Discovery: From material to data\nOnce prep is complete, biology becomes signals, and signals become files. This is where the story crosses a threshold: the sample is no longer just physical matter, it is now interpretable data.\nBut this is not a straight line. There are checks, failed runs, retries, and interpretation choices. Behind each clean chart in a final report is a less visible layer of judgment: what to filter, what to flag, what to treat as noise, and what to surface as meaningful.\nThis act reveals the tension between complexity and clarity. The system must preserve scientific nuance while preparing information that a non-specialist can actually use.",
+    "objectID": "sample-kit.html#logistics-and-turnaround-time",
+    "href": "sample-kit.html#logistics-and-turnaround-time",
+    "title": "1  Sample Kit",
+    "section": "1.4 Logistics and turnaround time",
+    "text": "1.4 Logistics and turnaround time\nOnce the kit leaves the user’s hands, the test enters a logistics system. Shipping speed, return labels, weekend delays, lab receiving hours, and intake queues all affect the user’s eventual experience.\nTurnaround time is not just a customer-support promise. It is a system constraint. If the business promises results in a certain number of days, the lab, data pipeline, report generation process, and support team all have to operate within that expectation.",
     "crumbs": [
-      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Chapter 1: Raw Reads — From Wet Lab to Web App</span>"
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Sample Kit</span>"
     ]
   },
   {
-    "objectID": "ch1-lab.html#act-3-resolution-from-data-to-report",
-    "href": "ch1-lab.html#act-3-resolution-from-data-to-report",
-    "title": "1  Chapter 1: Raw Reads — From Wet Lab to Web App",
-    "section": "1.5 Act 3 — Resolution: From data to report",
-    "text": "1.5 Act 3 — Resolution: From data to report\nThe pipeline converges in product form: a report that translates technical output into readable insights. Engineers and science teams align on structure, language, and thresholds so the report is both understandable and responsible.\nThe web app is not just a display layer. It is the final interpretation surface where lab quality, analysis logic, and communication design meet the user.\nWhat looked like a simple dashboard now reads differently: each metric reflects many upstream decisions, controls, and trade-offs.",
+    "objectID": "sample-kit.html#chain-of-custody",
+    "href": "sample-kit.html#chain-of-custody",
+    "title": "1  Sample Kit",
+    "section": "1.5 Chain of custody",
+    "text": "1.5 Chain of custody\nThe sample must remain identifiable and traceable without exposing unnecessary personal information. That requires a chain-of-custody design: identifiers on the kit, registration records, lab intake scans, processing timestamps, and status changes that connect the physical sample to its digital record.\nWhen this works, users see a simple status update. Behind that update is a record that lets the team answer harder questions: where is the sample, when was it received, what process step is it in, and whether anything unusual happened.",
     "crumbs": [
-      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Chapter 1: Raw Reads — From Wet Lab to Web App</span>"
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Sample Kit</span>"
     ]
   },
   {
-    "objectID": "ch1-lab.html#close",
-    "href": "ch1-lab.html#close",
-    "title": "1  Chapter 1: Raw Reads — From Wet Lab to Web App",
-    "section": "1.6 Close",
-    "text": "1.6 Close\nFrom wet lab gloves to web UI components, this workflow is one continuous story of trust.\nThe chapter closes on a simple idea: useful health technology is not built in one place. It is built across benches, pipelines, and product teams, one verified step at a time.",
+    "objectID": "sample-kit.html#chapter-close",
+    "href": "sample-kit.html#chapter-close",
+    "title": "1  Sample Kit",
+    "section": "1.6 Chapter close",
+    "text": "1.6 Chapter close\nThe kit is the user’s first interaction with the microbiome system. It also sets the quality boundary for everything that follows. A clean report starts with a collection experience that is simple for the user and precise enough for the lab.",
     "crumbs": [
-      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Chapter 1: Raw Reads — From Wet Lab to Web App</span>"
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Sample Kit</span>"
     ]
   },
   {
-    "objectID": "ch1-lab.html#fact-check-notes",
-    "href": "ch1-lab.html#fact-check-notes",
-    "title": "1  Chapter 1: Raw Reads — From Wet Lab to Web App",
-    "section": "1.7 Fact-check notes",
-    "text": "1.7 Fact-check notes\n\nTypical microbiome processing workflows include sample intake, controlled lab prep, sequencing, computational analysis, and user-facing report generation. \nContamination control and chain-of-custody practices materially affect downstream data reliability. \nFailed runs and reruns are a normal part of real-world lab and data pipelines. \nFiltering and thresholding choices can change how end users interpret microbiome findings. \nReport UX decisions influence user trust and comprehension of scientific uncertainty. \nCross-functional collaboration between lab, bioinformatics, and product teams is required for production-grade reports. \nTurnaround time constraints affect both lab operations and report delivery expectations. \nClear plain-language explanations improve user actionability compared with raw technical output alone.",
+    "objectID": "wet-lab.html",
+    "href": "wet-lab.html",
+    "title": "2  The Wet Lab",
+    "section": "",
+    "text": "2.1 Intake\nIn the wet lab, quality is built before analysis begins.\nThe work can look procedural from the outside: receive a sample, open a tube, move material, run instruments, record results. But each step protects the integrity of everything downstream. By the time a chart appears in a final report, many earlier decisions have already shaped what can be trusted.\nThe central question of this chapter is simple: what has to go right in the physical lab so digital outputs can later be trusted?\nLab intake is the point where logistics becomes laboratory work. The sample arrives, gets inspected, and is matched to the system record. The team checks whether the kit is registered, whether the identifiers match, whether the sample appears usable, and whether any exception needs to be flagged.\nThis stage is partly operational and partly scientific. A missing registration, damaged container, leaked sample, or unclear label may require manual review before the lab can proceed. The goal is not to push every sample forward. The goal is to make the right decision for each sample and preserve an audit trail for that decision.",
     "crumbs": [
-      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Chapter 1: Raw Reads — From Wet Lab to Web App</span>"
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>The Wet Lab</span>"
+    ]
+  },
+  {
+    "objectID": "wet-lab.html#contamination-control",
+    "href": "wet-lab.html#contamination-control",
+    "title": "2  The Wet Lab",
+    "section": "2.2 Contamination control",
+    "text": "2.2 Contamination control\nMicrobiome testing deals with microbial signals, which means contamination is a constant concern. Contamination can come from collection, transport, surfaces, reagents, instruments, or human handling. The lab process has to reduce the chances of contamination and detect it when it occurs.\nControls, separation of work areas, standardized handling, cleaning routines, and documented procedures all support this goal. These practices may not be visible in the final report, but they help determine whether the final report deserves confidence.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>The Wet Lab</span>"
+    ]
+  },
+  {
+    "objectID": "wet-lab.html#dna-extraction",
+    "href": "wet-lab.html#dna-extraction",
+    "title": "2  The Wet Lab",
+    "section": "2.3 DNA extraction",
+    "text": "2.3 DNA extraction\nDNA extraction is where the lab begins turning the sample into material that instruments can read. The challenge is not merely to extract DNA, but to do it consistently enough that results can be compared across samples.\nExtraction has trade-offs. Different organisms may be easier or harder to break open. Different protocols may produce different yields. Automation can improve consistency and throughput, but it also requires validation, monitoring, and maintenance.\nThis is where the lab’s operational design meets biology’s variability.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>The Wet Lab</span>"
+    ]
+  },
+  {
+    "objectID": "wet-lab.html#automation-and-scalability",
+    "href": "wet-lab.html#automation-and-scalability",
+    "title": "2  The Wet Lab",
+    "section": "2.4 Automation and scalability",
+    "text": "2.4 Automation and scalability\nWhen a microbiome test moves from a small pilot to a production service, scale changes the problem. Manual work that is acceptable for a few samples may become fragile when hundreds or thousands of samples move through the system.\nAutomation helps, but it does not remove responsibility. It shifts responsibility toward workflow design, instrument calibration, exception handling, and quality monitoring. A scalable lab needs clear rules for what happens when a run fails, when a control looks wrong, or when an instrument needs attention.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>The Wet Lab</span>"
+    ]
+  },
+  {
+    "objectID": "wet-lab.html#quality-checkpoints",
+    "href": "wet-lab.html#quality-checkpoints",
+    "title": "2  The Wet Lab",
+    "section": "2.5 Quality checkpoints",
+    "text": "2.5 Quality checkpoints\nQuality checkpoints create pause points before the system moves forward. A checkpoint may verify sample identity, extraction quality, instrument readiness, control performance, or run-level metrics.\nThese checkpoints prevent the pipeline from treating all inputs as equally trustworthy. They also create a history of why a sample moved forward, stopped, or had to be repeated.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>The Wet Lab</span>"
+    ]
+  },
+  {
+    "objectID": "wet-lab.html#chapter-close",
+    "href": "wet-lab.html#chapter-close",
+    "title": "2  The Wet Lab",
+    "section": "2.6 Chapter close",
+    "text": "2.6 Chapter close\nThe wet lab is not just a prelude to “the real data work.” It is part of the data system. If the lab process is inconsistent, the computational pipeline inherits uncertainty that software alone cannot fix.\nReliable digital interpretation begins with reliable physical handling.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>The Wet Lab</span>"
+    ]
+  },
+  {
+    "objectID": "wet-lab.html#fact-check-notes",
+    "href": "wet-lab.html#fact-check-notes",
+    "title": "2  The Wet Lab",
+    "section": "2.7 Fact-check notes",
+    "text": "2.7 Fact-check notes\n\nMicrobiome workflows commonly include intake, sample preparation, extraction, sequencing, and computational analysis. \nContamination control materially affects confidence in downstream microbial signal. \nAutomation can improve throughput and consistency but requires validation and monitoring.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>The Wet Lab</span>"
+    ]
+  },
+  {
+    "objectID": "ch03-material-to-data.html",
+    "href": "ch03-material-to-data.html",
+    "title": "3  From Material to Data",
+    "section": "",
+    "text": "3.1 Sequencing as translation\nAt some point in the workflow, the sample crosses a threshold.\nIt stops being only physical material and becomes data: instrument output, files, identifiers, quality metrics, and processing records. This transition is easy to underestimate because the final product hides it. Users see an interpreted report. Teams inside the system see a chain of conversions.\nThe work of this chapter is to follow that conversion.\nSequencing is a translation step. Biological material is processed by instruments that produce digital signals. Those signals are then converted into files that software can inspect, filter, and classify.\nThe instrument does not produce “answers.” It produces readings. The difference matters. A reading still has to be assessed for quality, connected to the correct sample, and interpreted in context.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>From Material to Data</span>"
+    ]
+  },
+  {
+    "objectID": "ch03-material-to-data.html#long-read-platforms",
+    "href": "ch03-material-to-data.html#long-read-platforms",
+    "title": "3  From Material to Data",
+    "section": "3.2 Long-read platforms",
+    "text": "3.2 Long-read platforms\nLong-read sequencing platforms can produce longer fragments of genetic information than short-read approaches. In microbiome analysis, longer reads can help with certain kinds of taxonomic resolution, but the value depends on the platform, protocol, database, and analysis pipeline.\nFor a user, the platform is usually invisible. For the system, it shapes what kind of data exists, what errors are likely, and what the pipeline must be designed to handle.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>From Material to Data</span>"
+    ]
+  },
+  {
+    "objectID": "ch03-material-to-data.html#files-metadata-and-identity",
+    "href": "ch03-material-to-data.html#files-metadata-and-identity",
+    "title": "3  From Material to Data",
+    "section": "3.3 Files, metadata, and identity",
+    "text": "3.3 Files, metadata, and identity\nOnce sequencing output exists, the sample is represented by files and metadata. A file may hold reads. Metadata may describe the sample, run, instrument, protocol, processing time, and quality checks.\nIdentity is critical here. A file is useful only if the system knows what sample it came from and what happened to it. The sample ID, run ID, file paths, processing version, and status records become the digital chain of custody.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>From Material to Data</span>"
+    ]
+  },
+  {
+    "objectID": "ch03-material-to-data.html#failed-runs-and-retries",
+    "href": "ch03-material-to-data.html#failed-runs-and-retries",
+    "title": "3  From Material to Data",
+    "section": "3.4 Failed runs and retries",
+    "text": "3.4 Failed runs and retries\nReal pipelines include failure. A run can fail quality checks. A sample can produce too little usable material. A control can look wrong. A file can be incomplete. A batch can need review before release.\nA mature system does not pretend these cases are rare edge conditions. It defines how they are detected, who reviews them, what gets repeated, and how the final state is recorded.\nRetries are not an embarrassment. They are part of responsible production.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>From Material to Data</span>"
+    ]
+  },
+  {
+    "objectID": "ch03-material-to-data.html#from-signal-to-readiness",
+    "href": "ch03-material-to-data.html#from-signal-to-readiness",
+    "title": "3  From Material to Data",
+    "section": "3.5 From signal to readiness",
+    "text": "3.5 From signal to readiness\nBefore analysis can produce user-facing meaning, the system has to decide whether the data is ready. That decision may include file completeness, read quality, sample-level metrics, control review, and successful handoff to the next pipeline stage.\nThis is the point where biology, instrumentation, and operations become software inputs.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>From Material to Data</span>"
+    ]
+  },
+  {
+    "objectID": "ch03-material-to-data.html#chapter-close",
+    "href": "ch03-material-to-data.html#chapter-close",
+    "title": "3  From Material to Data",
+    "section": "3.6 Chapter close",
+    "text": "3.6 Chapter close\nThe transition from material to data is not a single button press. It is a controlled handoff between lab processes and digital systems.\nBy the end of this stage, the sample is no longer just a tube. It is a structured set of files, records, and quality signals that the next system can process.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>From Material to Data</span>"
+    ]
+  },
+  {
+    "objectID": "ch03-material-to-data.html#fact-check-notes",
+    "href": "ch03-material-to-data.html#fact-check-notes",
+    "title": "3  From Material to Data",
+    "section": "3.7 Fact-check notes",
+    "text": "3.7 Fact-check notes\n\nSequencing instruments produce digital outputs that require downstream quality assessment and analysis. \nRun failures, low-yield samples, and reruns are normal operational cases in production laboratory workflows. \nMetadata and sample identifiers are necessary for traceability across lab and computational systems.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>From Material to Data</span>"
+    ]
+  },
+  {
+    "objectID": "ch04-bioinformatics-pipeline.html",
+    "href": "ch04-bioinformatics-pipeline.html",
+    "title": "4  The Bioinformatics Pipeline",
+    "section": "",
+    "text": "4.1 Raw reads\nThe bioinformatics pipeline is where raw sequencing output becomes structured biological interpretation.\nThis is the most invisible part of the user experience. A person opening a report may see percentages, categories, scores, or plain-language explanations. Behind those outputs is a series of computational decisions: what to keep, what to discard, what to compare against, and what to report.\nThe pipeline is not just code. It is scientific judgment encoded into repeatable steps.\nRaw reads are the starting point. They represent sequencing output before the system has decided which parts are usable.\nAt this stage, the data may include low-quality reads, artifacts, adapters, ambiguous segments, or other noise. Treating raw reads as final evidence would be irresponsible. The first job of the pipeline is to create a cleaner input for analysis while preserving enough traceability to explain what changed.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>The Bioinformatics Pipeline</span>"
+    ]
+  },
+  {
+    "objectID": "ch04-bioinformatics-pipeline.html#filtering",
+    "href": "ch04-bioinformatics-pipeline.html#filtering",
+    "title": "4  The Bioinformatics Pipeline",
+    "section": "4.2 Filtering",
+    "text": "4.2 Filtering\nFiltering removes or flags reads that do not meet the pipeline’s criteria. These criteria may consider quality scores, length, contamination indicators, or other technical properties.\nFiltering is powerful because it improves reliability. It is also consequential because it changes the data that moves forward. A pipeline should make filtering rules explicit, versioned, and testable.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>The Bioinformatics Pipeline</span>"
+    ]
+  },
+  {
+    "objectID": "ch04-bioinformatics-pipeline.html#classification",
+    "href": "ch04-bioinformatics-pipeline.html#classification",
+    "title": "4  The Bioinformatics Pipeline",
+    "section": "4.3 Classification",
+    "text": "4.3 Classification\nClassification compares processed reads against reference data to infer what organisms may be present. The result depends on the quality of the reads, the reference database, and the classification method.\nThis is where many users imagine the system simply “finds bacteria.” In practice, classification is a matching and inference problem. The pipeline has to handle uncertainty, similarity between organisms, incomplete reference coverage, and thresholds for confidence.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>The Bioinformatics Pipeline</span>"
+    ]
+  },
+  {
+    "objectID": "ch04-bioinformatics-pipeline.html#thresholds-and-noise",
+    "href": "ch04-bioinformatics-pipeline.html#thresholds-and-noise",
+    "title": "4  The Bioinformatics Pipeline",
+    "section": "4.4 Thresholds and noise",
+    "text": "4.4 Thresholds and noise\nNot every detected signal should become a user-facing result. Some signals may be too weak, too uncertain, or too likely to be noise. Thresholds help the system decide what is meaningful enough to show.\nThresholds are product decisions as much as technical decisions. If thresholds are too permissive, the report may overstate weak signals. If they are too strict, the report may hide useful information. The system has to balance clarity, caution, and scientific responsibility.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>The Bioinformatics Pipeline</span>"
+    ]
+  },
+  {
+    "objectID": "ch04-bioinformatics-pipeline.html#versioning",
+    "href": "ch04-bioinformatics-pipeline.html#versioning",
+    "title": "4  The Bioinformatics Pipeline",
+    "section": "4.5 Versioning",
+    "text": "4.5 Versioning\nPipelines change. Reference databases update. Classification methods improve. Filtering rules may be refined. These changes can alter results.\nThat makes versioning essential. A report should be tied to the pipeline version, database version, and interpretation logic used to produce it. Without versioning, it becomes difficult to explain why two reports differ or reproduce a past result.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>The Bioinformatics Pipeline</span>"
+    ]
+  },
+  {
+    "objectID": "ch04-bioinformatics-pipeline.html#pipeline-infographic",
+    "href": "ch04-bioinformatics-pipeline.html#pipeline-infographic",
+    "title": "4  The Bioinformatics Pipeline",
+    "section": "4.6 Pipeline infographic",
+    "text": "4.6 Pipeline infographic\nThe core pipeline can be represented as a simple flow:\n\nRaw sequencing output\nFile validation\nRead quality checks\nFiltering and cleanup\nClassification against reference data\nAbundance or presence calculations\nInterpretation rules\nReport-ready outputs\n\nThis flow is a simplification, but it helps reveal the system shape. The report is not generated directly from the sample. It is generated after a sequence of transformations.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>The Bioinformatics Pipeline</span>"
+    ]
+  },
+  {
+    "objectID": "ch04-bioinformatics-pipeline.html#chapter-close",
+    "href": "ch04-bioinformatics-pipeline.html#chapter-close",
+    "title": "4  The Bioinformatics Pipeline",
+    "section": "4.7 Chapter close",
+    "text": "4.7 Chapter close\nThe bioinformatics pipeline turns complexity into structured results, but it must not erase uncertainty. Its job is to preserve enough scientific nuance while producing outputs that the rest of the product can responsibly explain.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>The Bioinformatics Pipeline</span>"
+    ]
+  },
+  {
+    "objectID": "ch04-bioinformatics-pipeline.html#fact-check-notes",
+    "href": "ch04-bioinformatics-pipeline.html#fact-check-notes",
+    "title": "4  The Bioinformatics Pipeline",
+    "section": "4.8 Fact-check notes",
+    "text": "4.8 Fact-check notes\n\nMicrobiome bioinformatics pipelines typically include read quality control, filtering, classification, and report-oriented summarization. \nReference database choice and version can influence classification results. \nThresholding choices affect which signals become visible to end users.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>The Bioinformatics Pipeline</span>"
+    ]
+  },
+  {
+    "objectID": "master-db.html",
+    "href": "master-db.html",
+    "title": "5  Master Database",
+    "section": "",
+    "text": "5.1 What the database stores\nThe master database is the memory of the microbiome system.\nIt connects the physical sample, the lab workflow, the sequencing output, the pipeline results, and the final report. Without it, the system would be a loose set of files and events. With it, the system can answer a more important question: what happened to this sample, and why does the report say what it says?\nAt minimum, the database needs to connect several kinds of records:\nThe exact schema depends on the product and organization, but the purpose is consistent: keep the workflow traceable from collection to report.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Master Database</span>"
+    ]
+  },
+  {
+    "objectID": "master-db.html#what-the-database-stores",
+    "href": "master-db.html#what-the-database-stores",
+    "title": "5  Master Database",
+    "section": "",
+    "text": "Kit and sample identifiers\nUser or account linkage\nRegistration status\nLab intake status\nProcessing timestamps\nSequencing run metadata\nPipeline outputs\nReport status\nVersion information\nExceptions and review notes",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Master Database</span>"
+    ]
+  },
+  {
+    "objectID": "master-db.html#sample-metadata",
+    "href": "master-db.html#sample-metadata",
+    "title": "5  Master Database",
+    "section": "5.2 Sample metadata",
+    "text": "5.2 Sample metadata\nSample metadata describes the context around the sample. Some metadata is operational, such as kit ID, received date, processing status, and batch membership. Some may be user-provided or product-specific, depending on the test design.\nMetadata quality matters because downstream systems use it to decide what to process, what to display, and what to flag for review. A missing or inconsistent field can create confusion across lab operations, data processing, support, and user experience.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Master Database</span>"
+    ]
+  },
+  {
+    "objectID": "master-db.html#reference-data",
+    "href": "master-db.html#reference-data",
+    "title": "5  Master Database",
+    "section": "5.3 Reference data",
+    "text": "5.3 Reference data\nThe database may also track reference data used by the analysis pipeline. This can include taxonomy references, organism metadata, interpretation rules, report text, thresholds, and versioned lookup tables.\nReference data is not static background material. It shapes interpretation. If the reference set changes, the output may change. That is why reference versions should be linked to pipeline runs and reports.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Master Database</span>"
+    ]
+  },
+  {
+    "objectID": "master-db.html#result-history",
+    "href": "master-db.html#result-history",
+    "title": "5  Master Database",
+    "section": "5.4 Result history",
+    "text": "5.4 Result history\nA production system should avoid treating results as disposable. It should preserve enough result history to support review, reproducibility, and user support.\nFor example, the system may need to know whether a report was generated from the first run or a rerun, which pipeline version was used, whether a result was manually reviewed, or whether a later correction was issued.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Master Database</span>"
+    ]
+  },
+  {
+    "objectID": "master-db.html#traceability",
+    "href": "master-db.html#traceability",
+    "title": "5  Master Database",
+    "section": "5.5 Traceability",
+    "text": "5.5 Traceability\nTraceability is the database’s most important job. It allows the team to follow a result backward:\n\nThe user sees a report.\nThe report points to interpreted outputs.\nThe interpreted outputs point to pipeline results.\nThe pipeline results point to files and versions.\nThe files point to sequencing runs.\nThe sequencing runs point to lab processing.\nThe lab processing points to the original sample and kit.\n\nThis chain is what makes the report explainable.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Master Database</span>"
+    ]
+  },
+  {
+    "objectID": "master-db.html#product-and-operations",
+    "href": "master-db.html#product-and-operations",
+    "title": "5  Master Database",
+    "section": "5.6 Product and operations",
+    "text": "5.6 Product and operations\nDifferent teams rely on the same database for different reasons. The lab wants to know what to process. Bioinformatics wants to know which files and versions belong together. Product wants to know what can be shown. Support wants to know where a user’s sample is. Compliance or quality teams may need the audit trail.\nThe master database is therefore not just a technical backend. It is a coordination layer.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Master Database</span>"
+    ]
+  },
+  {
+    "objectID": "master-db.html#chapter-close",
+    "href": "master-db.html#chapter-close",
+    "title": "5  Master Database",
+    "section": "5.7 Chapter close",
+    "text": "5.7 Chapter close\nThe master database turns many disconnected events into one coherent sample story. It does not create scientific truth by itself, but it preserves the context required to understand and defend a result.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Master Database</span>"
+    ]
+  },
+  {
+    "objectID": "master-db.html#fact-check-notes",
+    "href": "master-db.html#fact-check-notes",
+    "title": "5  Master Database",
+    "section": "5.8 Fact-check notes",
+    "text": "5.8 Fact-check notes\n\nLaboratory and analysis systems commonly require sample identifiers, metadata, processing status, and audit trails. \nVersioning reference data and analysis outputs supports reproducibility and result review. \nTraceability across collection, processing, analysis, and reporting is central to production-grade diagnostic and health-data workflows.",
+    "crumbs": [
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Master Database</span>"
+    ]
+  },
+  {
+    "objectID": "ch06-data-to-report.html",
+    "href": "ch06-data-to-report.html",
+    "title": "6  From Data to Report",
+    "section": "",
+    "text": "6.1 Interpretation logic\nThe report is where technical output becomes human-facing meaning.\nA pipeline can produce structured results, but users do not experience structured results directly. They experience language, charts, scores, explanations, recommendations, caveats, and visual hierarchy. The report is not a passive export. It is an interpretation layer.\nInterpretation logic decides how analysis outputs become report content. It may map organisms to categories, compare values to reference ranges, calculate scores, select explanatory text, or decide when a result should be hidden because confidence is too low.\nThis logic should be explicit and reviewable. If the report says something is “high,” “low,” “balanced,” “diverse,” or “needs attention,” the system should be able to explain how that label was assigned.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>From Data to Report</span>"
+    ]
+  },
+  {
+    "objectID": "ch06-data-to-report.html#scientific-uncertainty",
+    "href": "ch06-data-to-report.html#scientific-uncertainty",
+    "title": "6  From Data to Report",
+    "section": "6.2 Scientific uncertainty",
+    "text": "6.2 Scientific uncertainty\nMicrobiome data can be complex and context-dependent. A responsible report should avoid pretending that every result is simple, final, or independently actionable.\nThe reporting layer has to decide how to communicate uncertainty without overwhelming the reader. It can do this through careful wording, confidence indicators, explanatory notes, and clear boundaries around what the test can and cannot say.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>From Data to Report</span>"
+    ]
+  },
+  {
+    "objectID": "ch06-data-to-report.html#plain-language-translation",
+    "href": "ch06-data-to-report.html#plain-language-translation",
+    "title": "6  From Data to Report",
+    "section": "6.3 Plain-language translation",
+    "text": "6.3 Plain-language translation\nPlain language is not simplification for its own sake. It is a usability requirement.\nThe report should translate technical concepts into language a user can understand while preserving the meaning of the underlying science. A good explanation helps the reader understand what was measured, what it may suggest, and what should not be inferred from it.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>From Data to Report</span>"
+    ]
+  },
+  {
+    "objectID": "ch06-data-to-report.html#review-and-validation",
+    "href": "ch06-data-to-report.html#review-and-validation",
+    "title": "6  From Data to Report",
+    "section": "6.4 Review and validation",
+    "text": "6.4 Review and validation\nBefore report content reaches users, the system needs validation. Science teams may review interpretation rules. Product teams may review readability. Engineering teams may test that the correct data appears in the correct places. Quality teams may review edge cases and exception paths.\nValidation should include normal cases and uncomfortable cases:\n\nMissing data\nLow-confidence results\nFailed or repeated processing\nConflicting signals\nUnsupported recommendations\nUnexpected combinations of values\n\nThe goal is not only to make the report look correct when everything goes well. The goal is to make it behave responsibly when the data is messy.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>From Data to Report</span>"
+    ]
+  },
+  {
+    "objectID": "ch06-data-to-report.html#report-generation",
+    "href": "ch06-data-to-report.html#report-generation",
+    "title": "6  From Data to Report",
+    "section": "6.5 Report generation",
+    "text": "6.5 Report generation\nReport generation is the final assembly step. The system combines user context, interpreted results, report templates, charts, explanatory copy, and status rules into a finished experience.\nThis step should be reproducible. If a report is regenerated later, the team should know whether it used the same data, same rules, same text, and same versions.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>From Data to Report</span>"
+    ]
+  },
+  {
+    "objectID": "ch06-data-to-report.html#chapter-close",
+    "href": "ch06-data-to-report.html#chapter-close",
+    "title": "6  From Data to Report",
+    "section": "6.6 Chapter close",
+    "text": "6.6 Chapter close\nThe report is where the system speaks to the user. That makes it one of the highest-responsibility surfaces in the whole workflow.\nGood reporting does not merely display data. It communicates what the system knows, what it does not know, and how the user should read the result.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>From Data to Report</span>"
+    ]
+  },
+  {
+    "objectID": "ch06-data-to-report.html#fact-check-notes",
+    "href": "ch06-data-to-report.html#fact-check-notes",
+    "title": "6  From Data to Report",
+    "section": "6.7 Fact-check notes",
+    "text": "6.7 Fact-check notes\n\nUser-facing health reports require interpretation layers that translate technical outputs into understandable explanations. \nReport wording, thresholds, and visualization choices influence user understanding and trust. \nValidation should cover edge cases, missing data, and low-confidence outputs before release.",
+    "crumbs": [
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>From Data to Report</span>"
+    ]
+  },
+  {
+    "objectID": "ch07-web-app-interpretation.html",
+    "href": "ch07-web-app-interpretation.html",
+    "title": "7  The Web App",
+    "section": "",
+    "text": "7.1 The dashboard problem\nThe web app is not just where the report is displayed.\nIt is the final interpretation surface where lab quality, analysis logic, database records, report language, and user experience meet. By the time a user reaches the dashboard, the system has already made many decisions. The web app decides how those decisions are revealed.\nDashboards can make complex systems feel clean. That is useful, but it can also be misleading. A simple number or chart may hide uncertainty, filtering, thresholds, missing data, and interpretation rules.\nThe product challenge is to make the dashboard clear without making it falsely certain.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>The Web App</span>"
+    ]
+  },
+  {
+    "objectID": "ch07-web-app-interpretation.html#metrics-and-hierarchy",
+    "href": "ch07-web-app-interpretation.html#metrics-and-hierarchy",
+    "title": "7  The Web App",
+    "section": "7.2 Metrics and hierarchy",
+    "text": "7.2 Metrics and hierarchy\nA report surface usually needs hierarchy. Some information should be immediately visible. Some should be available on demand. Some should be tucked into explanations, methodology sections, or support documentation.\nThe hierarchy communicates importance. If a metric is large, colorful, and placed at the top, users will treat it as meaningful. That means visual design becomes part of the interpretation system.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>The Web App</span>"
+    ]
+  },
+  {
+    "objectID": "ch07-web-app-interpretation.html#trust-building-ux",
+    "href": "ch07-web-app-interpretation.html#trust-building-ux",
+    "title": "7  The Web App",
+    "section": "7.3 Trust-building UX",
+    "text": "7.3 Trust-building UX\nTrust is built through consistency, clarity, and honest boundaries. A web app can support trust by showing:\n\nWhere the sample is in the workflow\nWhen the report was generated\nWhat each metric means\nWhat the test can and cannot conclude\nWhen a result is informational rather than diagnostic\nHow to read uncertainty or confidence\n\nTrust is damaged when the interface hides caveats, overstates precision, or makes unsupported recommendations feel authoritative.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>The Web App</span>"
+    ]
+  },
+  {
+    "objectID": "ch07-web-app-interpretation.html#status-and-exceptions",
+    "href": "ch07-web-app-interpretation.html#status-and-exceptions",
+    "title": "7  The Web App",
+    "section": "7.4 Status and exceptions",
+    "text": "7.4 Status and exceptions\nNot every user arrives at a completed report. Some users are waiting for a kit. Some have sent a sample that has not been received. Some samples fail intake or require reruns. Some reports may be delayed.\nThe web app needs to handle these states as first-class experiences. A vague “processing” status may be simple, but it can create anxiety and support load. Better status design explains the next step without exposing unnecessary internal complexity.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>The Web App</span>"
+    ]
+  },
+  {
+    "objectID": "ch07-web-app-interpretation.html#product-design-and-science-alignment",
+    "href": "ch07-web-app-interpretation.html#product-design-and-science-alignment",
+    "title": "7  The Web App",
+    "section": "7.5 Product design and science alignment",
+    "text": "7.5 Product design and science alignment\nProduct teams and science teams need a shared language. The science team may think in terms of confidence, uncertainty, validation, and limitations. The product team may think in terms of clarity, conversion, engagement, and comprehension.\nThe best report experience comes from aligning these priorities rather than letting one override the other.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>The Web App</span>"
+    ]
+  },
+  {
+    "objectID": "ch07-web-app-interpretation.html#chapter-close",
+    "href": "ch07-web-app-interpretation.html#chapter-close",
+    "title": "7  The Web App",
+    "section": "7.6 Chapter close",
+    "text": "7.6 Chapter close\nThe web app is the user’s window into the microbiome system. It should not pretend the system is simpler than it is, but it should make the complexity readable.\nA well-designed interface turns a technical pipeline into an understandable experience without breaking the chain of responsibility behind it.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>The Web App</span>"
+    ]
+  },
+  {
+    "objectID": "ch07-web-app-interpretation.html#fact-check-notes",
+    "href": "ch07-web-app-interpretation.html#fact-check-notes",
+    "title": "7  The Web App",
+    "section": "7.7 Fact-check notes",
+    "text": "7.7 Fact-check notes\n\nUX design choices influence how users interpret scientific or health-related information. \nStatus visibility can reduce uncertainty and support burden in multi-step service workflows. \nClear caveats and explanations help prevent overinterpretation of complex biological results.",
+    "crumbs": [
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>The Web App</span>"
+    ]
+  },
+  {
+    "objectID": "ch08-system-of-trust.html",
+    "href": "ch08-system-of-trust.html",
+    "title": "8  Continuous System of Trust",
+    "section": "",
+    "text": "8.1 Trust is cumulative\nFrom wet lab gloves to web UI components, the microbiome workflow is one continuous story of trust.\nThe user sees a kit, a progress update, and a report. The organization sees a chain of teams, tools, checks, and decisions. The real system is the connection between those views.\nTrust does not appear at the end of the workflow. It accumulates.\nThe kit has to guide collection. Logistics has to protect the sample. Intake has to verify identity and condition. The lab has to control contamination and produce usable material. Sequencing has to generate files. The pipeline has to process those files responsibly. The database has to preserve traceability. The report has to explain results clearly. The web app has to present them honestly.\nNo single team owns all of that. Every team owns part of the user’s eventual confidence.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Continuous System of Trust</span>"
+    ]
+  },
+  {
+    "objectID": "ch08-system-of-trust.html#the-hidden-handoffs",
+    "href": "ch08-system-of-trust.html#the-hidden-handoffs",
+    "title": "8  Continuous System of Trust",
+    "section": "8.2 The hidden handoffs",
+    "text": "8.2 The hidden handoffs\nMost failures in complex systems happen at handoffs. A sample moves from user to courier, courier to lab, lab to sequencing, sequencing to files, files to pipeline, pipeline to database, database to report, report to interface, and interface to user understanding.\nEach handoff needs a contract. What is being passed? What does “ready” mean? What happens if something is missing? Who owns the exception?\nGood systems make those contracts explicit.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Continuous System of Trust</span>"
+    ]
+  },
+  {
+    "objectID": "ch08-system-of-trust.html#useful-health-technology-is-cross-functional",
+    "href": "ch08-system-of-trust.html#useful-health-technology-is-cross-functional",
+    "title": "8  Continuous System of Trust",
+    "section": "8.3 Useful health technology is cross-functional",
+    "text": "8.3 Useful health technology is cross-functional\nA microbiome report is not built in one place. It is built across benches, pipelines, databases, review meetings, product decisions, support workflows, and release processes.\nThat cross-functional reality is easy to hide from users, but it is the main reason the final experience can feel simple. Simplicity at the surface usually means coordination underneath.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Continuous System of Trust</span>"
+    ]
+  },
+  {
+    "objectID": "ch08-system-of-trust.html#what-the-report-really-represents",
+    "href": "ch08-system-of-trust.html#what-the-report-really-represents",
+    "title": "8  Continuous System of Trust",
+    "section": "8.4 What the report really represents",
+    "text": "8.4 What the report really represents\nBy the end of the journey, each visible metric represents a long chain of upstream work:\n\nA sample that was collected and preserved\nA kit that was identified and tracked\nA lab process that produced usable material\nA sequencing run that generated analyzable output\nA pipeline that filtered and classified data\nA database that preserved versions and context\nAn interpretation layer that mapped results to meaning\nA web experience that communicated that meaning\n\nThe dashboard is not the system. It is the system’s final surface.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Continuous System of Trust</span>"
+    ]
+  },
+  {
+    "objectID": "ch08-system-of-trust.html#closing-thought",
+    "href": "ch08-system-of-trust.html#closing-thought",
+    "title": "8  Continuous System of Trust",
+    "section": "8.5 Closing thought",
+    "text": "8.5 Closing thought\nUseful health technology is not built by making complexity disappear. It is built by deciding which complexity the user should never have to manage, which complexity must be explained, and which complexity must remain visible for trust.\nThe microbiome test begins with a small kit at home. It ends with a report on a screen. In between is a production system that turns biological material into understandable information, one verified step at a time.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Continuous System of Trust</span>"
+    ]
+  },
+  {
+    "objectID": "ch08-system-of-trust.html#fact-check-notes",
+    "href": "ch08-system-of-trust.html#fact-check-notes",
+    "title": "8  Continuous System of Trust",
+    "section": "8.6 Fact-check notes",
+    "text": "8.6 Fact-check notes\n\nProduction health-data workflows require coordination across operations, laboratory, software, product, and support teams. \nHandoffs and exception paths are important reliability points in multi-stage systems. \nUser-facing simplicity often depends on significant hidden operational and technical coordination.",
+    "crumbs": [
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Continuous System of Trust</span>"
     ]
   },
   {
     "objectID": "resources.html",
     "href": "resources.html",
-    "title": "2  Resources",
+    "title": "9  Resources",
     "section": "",
-    "text": "2.1 Production checklist",
+    "text": "9.1 Production checklist",
     "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Resources</span>"
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Resources</span>"
     ]
   },
   {
     "objectID": "resources.html#production-checklist",
     "href": "resources.html#production-checklist",
-    "title": "2  Resources",
+    "title": "9  Resources",
     "section": "",
     "text": "Create a trailer.\nCreate shorts for Instagram and YouTube.\nCreate blog posts.\nCreate marketing Instagram posts.\nUpload to YouTube with timestamps.\nUpload the main details to IMDb.",
     "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Resources</span>"
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Resources</span>"
     ]
   },
   {
     "objectID": "resources.html#editorial-backlog",
     "href": "resources.html#editorial-backlog",
-    "title": "2  Resources",
-    "section": "2.2 Editorial backlog",
-    "text": "2.2 Editorial backlog\n\nAdd citations for each fact-check note in Chapter 1.\nCapture visuals for sequencing hardware and lab workflows.\nConvert pipeline notes into a polished infographic.\nExpand the interpretation section with concrete report examples.",
+    "title": "9  Resources",
+    "section": "9.2 Editorial backlog",
+    "text": "9.2 Editorial backlog\n\nAdd citations for each fact-check note across all chapters.\nCapture visuals for sequencing hardware and lab workflows.\nConvert pipeline notes into a polished infographic.\nExpand the interpretation section with concrete report examples.\nAdd screenshots or wireframes for the web app interpretation chapter.\nDecide whether notes.qmd should remain as private source notes or be removed after the draft stabilizes.",
     "crumbs": [
-      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Resources</span>"
-    ]
-  },
-  {
-    "objectID": "references.html",
-    "href": "references.html",
-    "title": "References",
-    "section": "",
-    "text": "Systems Decoded\n      \n    \n    \n      \n    \n    \n      \n        \n          Home\n        \n        \n          Volumes\n          \n            1. Microbiome\n            2. Mutual Funds",
-    "crumbs": [
-      "References"
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Resources</span>"
     ]
   }
 ]
