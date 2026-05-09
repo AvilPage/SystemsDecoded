@@ -1,0 +1,30 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+
+website:
+  title: "Systems Decoded"
+  navbar:
+    left:
+      - text: "Home"
+        href: index.html
+      - text: "Volumes"
+        menu:
+          - text: "1. Microbiome"
+            href: microbiome/
+          - text: "2. Mutual Funds"
+            href: mutual-funds/
+
+bibliography: references.bib
+
+format:
+  html:
+    theme:
+      - default
+    css: styles.css
+    toc: true
+
+execute:
+  echo: false

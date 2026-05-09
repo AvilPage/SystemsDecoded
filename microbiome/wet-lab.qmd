@@ -1,0 +1,51 @@
+# The Wet Lab
+
+In the wet lab, quality is built before analysis begins.
+
+The work can look procedural from the outside: receive a sample, open a tube, move material, run instruments, record results. But each step protects the integrity of everything downstream. By the time a chart appears in a final report, many earlier decisions have already shaped what can be trusted.
+
+The central question of this chapter is simple: what has to go right in the physical lab so digital outputs can later be trusted?
+
+## Intake
+
+Lab intake is the point where logistics becomes laboratory work. The sample arrives, gets inspected, and is matched to the system record. The team checks whether the kit is registered, whether the identifiers match, whether the sample appears usable, and whether any exception needs to be flagged.
+
+This stage is partly operational and partly scientific. A missing registration, damaged container, leaked sample, or unclear label may require manual review before the lab can proceed. The goal is not to push every sample forward. The goal is to make the right decision for each sample and preserve an audit trail for that decision.
+
+## Contamination control
+
+Microbiome testing deals with microbial signals, which means contamination is a constant concern. Contamination can come from collection, transport, surfaces, reagents, instruments, or human handling. The lab process has to reduce the chances of contamination and detect it when it occurs.
+
+Controls, separation of work areas, standardized handling, cleaning routines, and documented procedures all support this goal. These practices may not be visible in the final report, but they help determine whether the final report deserves confidence.
+
+## DNA extraction
+
+DNA extraction is where the lab begins turning the sample into material that instruments can read. The challenge is not merely to extract DNA, but to do it consistently enough that results can be compared across samples.
+
+Extraction has trade-offs. Different organisms may be easier or harder to break open. Different protocols may produce different yields. Automation can improve consistency and throughput, but it also requires validation, monitoring, and maintenance.
+
+This is where the lab's operational design meets biology's variability.
+
+## Automation and scalability
+
+When a microbiome test moves from a small pilot to a production service, scale changes the problem. Manual work that is acceptable for a few samples may become fragile when hundreds or thousands of samples move through the system.
+
+Automation helps, but it does not remove responsibility. It shifts responsibility toward workflow design, instrument calibration, exception handling, and quality monitoring. A scalable lab needs clear rules for what happens when a run fails, when a control looks wrong, or when an instrument needs attention.
+
+## Quality checkpoints
+
+Quality checkpoints create pause points before the system moves forward. A checkpoint may verify sample identity, extraction quality, instrument readiness, control performance, or run-level metrics.
+
+These checkpoints prevent the pipeline from treating all inputs as equally trustworthy. They also create a history of why a sample moved forward, stopped, or had to be repeated.
+
+## Chapter close
+
+The wet lab is not just a prelude to "the real data work." It is part of the data system. If the lab process is inconsistent, the computational pipeline inherits uncertainty that software alone cannot fix.
+
+Reliable digital interpretation begins with reliable physical handling.
+
+## Fact-check notes
+
+- Microbiome workflows commonly include intake, sample preparation, extraction, sequencing, and computational analysis. <!-- needs-source -->
+- Contamination control materially affects confidence in downstream microbial signal. <!-- needs-source -->
+- Automation can improve throughput and consistency but requires validation and monitoring. <!-- needs-source -->

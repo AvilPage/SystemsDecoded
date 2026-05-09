@@ -1,0 +1,22 @@
+# Chapter 1: Mutual Funds — Behind the Scenes
+
+## Premise
+
+This chapter explores how mutual funds work behind the scenes: fund structure, cash flows, net asset value calculation, compliance, operations, and the layers between portfolio activity and the investor-facing experience.
+
+## Current status
+
+This chapter currently serves as a structured placeholder so the finance volume has a clear narrative entry point while the full story is being developed.
+
+## Planned focus areas
+
+- what a mutual fund actually is,
+- who operates it and who regulates it,
+- what happens when investors buy or redeem,
+- how holdings, pricing, and reporting are maintained,
+- what the investor sees versus what happens operationally.
+
+## Expansion path
+
+As this chapter matures, it can grow into a system narrative that connects the investor journey with the back-office machinery that keeps a fund accurate, compliant, and understandable.
+

@@ -1,0 +1,70 @@
+# Master Database
+
+The master database is the memory of the microbiome system.
+
+It connects the physical sample, the lab workflow, the sequencing output, the pipeline results, and the final report. Without it, the system would be a loose set of files and events. With it, the system can answer a more important question: what happened to this sample, and why does the report say what it says?
+
+## What the database stores
+
+At minimum, the database needs to connect several kinds of records:
+
+- Kit and sample identifiers
+- User or account linkage
+- Registration status
+- Lab intake status
+- Processing timestamps
+- Sequencing run metadata
+- Pipeline outputs
+- Report status
+- Version information
+- Exceptions and review notes
+
+The exact schema depends on the product and organization, but the purpose is consistent: keep the workflow traceable from collection to report.
+
+## Sample metadata
+
+Sample metadata describes the context around the sample. Some metadata is operational, such as kit ID, received date, processing status, and batch membership. Some may be user-provided or product-specific, depending on the test design.
+
+Metadata quality matters because downstream systems use it to decide what to process, what to display, and what to flag for review. A missing or inconsistent field can create confusion across lab operations, data processing, support, and user experience.
+
+## Reference data
+
+The database may also track reference data used by the analysis pipeline. This can include taxonomy references, organism metadata, interpretation rules, report text, thresholds, and versioned lookup tables.
+
+Reference data is not static background material. It shapes interpretation. If the reference set changes, the output may change. That is why reference versions should be linked to pipeline runs and reports.
+
+## Result history
+
+A production system should avoid treating results as disposable. It should preserve enough result history to support review, reproducibility, and user support.
+
+For example, the system may need to know whether a report was generated from the first run or a rerun, which pipeline version was used, whether a result was manually reviewed, or whether a later correction was issued.
+
+## Traceability
+
+Traceability is the database's most important job. It allows the team to follow a result backward:
+
+1. The user sees a report.
+2. The report points to interpreted outputs.
+3. The interpreted outputs point to pipeline results.
+4. The pipeline results point to files and versions.
+5. The files point to sequencing runs.
+6. The sequencing runs point to lab processing.
+7. The lab processing points to the original sample and kit.
+
+This chain is what makes the report explainable.
+
+## Product and operations
+
+Different teams rely on the same database for different reasons. The lab wants to know what to process. Bioinformatics wants to know which files and versions belong together. Product wants to know what can be shown. Support wants to know where a user's sample is. Compliance or quality teams may need the audit trail.
+
+The master database is therefore not just a technical backend. It is a coordination layer.
+
+## Chapter close
+
+The master database turns many disconnected events into one coherent sample story. It does not create scientific truth by itself, but it preserves the context required to understand and defend a result.
+
+## Fact-check notes
+
+- Laboratory and analysis systems commonly require sample identifiers, metadata, processing status, and audit trails. <!-- needs-source -->
+- Versioning reference data and analysis outputs supports reproducibility and result review. <!-- needs-source -->
+- Traceability across collection, processing, analysis, and reporting is central to production-grade diagnostic and health-data workflows. <!-- needs-source -->

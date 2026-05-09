@@ -1,0 +1,46 @@
+project:
+  type: book
+  output-dir: ../docs/microbiome
+
+book:
+  title: "Microbiome: From Wet Lab to Web App"
+  author: "Anand Reddy Pandikunta"
+  date: "4/17/2026"
+  navbar:
+    background: primary
+    foreground: light
+    left:
+      - text: "Home"
+        href: ../
+      - text: "Volumes"
+        menu:
+          - text: "1. Microbiome"
+            href: ../microbiome/
+          - text: "2. Mutual Funds"
+            href: ../mutual-funds/
+  chapters:
+    - index.qmd
+    - sample-kit.qmd
+    - wet-lab.qmd
+    - ch03-material-to-data.qmd
+    - ch04-bioinformatics-pipeline.qmd
+    - master-db.qmd
+    - ch06-data-to-report.qmd
+    - ch07-web-app-interpretation.qmd
+    - ch08-system-of-trust.qmd
+    - resources.qmd
+    - references.qmd
+
+bibliography: ../references.bib
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: ../styles.css
+    toc: true
+    margin-header: margin-header.qmd
+
+execute:
+  echo: false

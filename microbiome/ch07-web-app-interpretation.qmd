@@ -1,0 +1,54 @@
+# The Web App
+
+The web app is not just where the report is displayed.
+
+It is the final interpretation surface where lab quality, analysis logic, database records, report language, and user experience meet. By the time a user reaches the dashboard, the system has already made many decisions. The web app decides how those decisions are revealed.
+
+## The dashboard problem
+
+Dashboards can make complex systems feel clean. That is useful, but it can also be misleading. A simple number or chart may hide uncertainty, filtering, thresholds, missing data, and interpretation rules.
+
+The product challenge is to make the dashboard clear without making it falsely certain.
+
+## Metrics and hierarchy
+
+A report surface usually needs hierarchy. Some information should be immediately visible. Some should be available on demand. Some should be tucked into explanations, methodology sections, or support documentation.
+
+The hierarchy communicates importance. If a metric is large, colorful, and placed at the top, users will treat it as meaningful. That means visual design becomes part of the interpretation system.
+
+## Trust-building UX
+
+Trust is built through consistency, clarity, and honest boundaries. A web app can support trust by showing:
+
+- Where the sample is in the workflow
+- When the report was generated
+- What each metric means
+- What the test can and cannot conclude
+- When a result is informational rather than diagnostic
+- How to read uncertainty or confidence
+
+Trust is damaged when the interface hides caveats, overstates precision, or makes unsupported recommendations feel authoritative.
+
+## Status and exceptions
+
+Not every user arrives at a completed report. Some users are waiting for a kit. Some have sent a sample that has not been received. Some samples fail intake or require reruns. Some reports may be delayed.
+
+The web app needs to handle these states as first-class experiences. A vague "processing" status may be simple, but it can create anxiety and support load. Better status design explains the next step without exposing unnecessary internal complexity.
+
+## Product design and science alignment
+
+Product teams and science teams need a shared language. The science team may think in terms of confidence, uncertainty, validation, and limitations. The product team may think in terms of clarity, conversion, engagement, and comprehension.
+
+The best report experience comes from aligning these priorities rather than letting one override the other.
+
+## Chapter close
+
+The web app is the user's window into the microbiome system. It should not pretend the system is simpler than it is, but it should make the complexity readable.
+
+A well-designed interface turns a technical pipeline into an understandable experience without breaking the chain of responsibility behind it.
+
+## Fact-check notes
+
+- UX design choices influence how users interpret scientific or health-related information. <!-- needs-source -->
+- Status visibility can reduce uncertainty and support burden in multi-step service workflows. <!-- needs-source -->
+- Clear caveats and explanations help prevent overinterpretation of complex biological results. <!-- needs-source -->

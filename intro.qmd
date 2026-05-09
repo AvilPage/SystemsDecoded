@@ -1,0 +1,13 @@
+# Introduction
+
+This book is organized episode by episode.
+
+Each episode section can contain:
+
+- an overview page with the episode premise and scope,
+- a story chapter that captures the narrative arc,
+- supporting resources, references, and production notes as the work matures.
+
+That structure lets the project function both as a creative development workspace and as a publishable reader for the broader *Systems Decoded* series.
+
+The current book merges the available episode folders directly into the Quarto table of contents, making it easier to build one cohesive publication rather than a collection of disconnected notes.

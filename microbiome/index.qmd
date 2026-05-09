@@ -1,0 +1,19 @@
+# Introduction {.unnumbered}
+
+![MicroBiome Test Journey](images/mb-flow.png)
+
+Without much friction, a person can order a microbiome test, collect a sample at home, send it back, and later open a report on a screen. The experience can feel almost simple.
+
+The system behind that simplicity is not simple.
+
+A microbiome test moves through packaging, user instructions, sample logistics, lab intake, DNA extraction, sequencing, bioinformatics, interpretation, report generation, and user-facing product design. Each stage depends on the one before it. Each stage also leaves room for operational judgment: what counts as a valid sample, what gets retried, what gets filtered, what gets interpreted, and what finally gets shown to a user.
+
+The goal of this book is to make that invisible system legible.
+
+This is not a laboratory manual and it is not medical advice. It is a systems story: how physical material becomes data, how data becomes interpretation, and how interpretation becomes a product that people can read and trust.
+
+## How this book is organized
+
+The first chapters follow the physical journey of the test kit and sample. The middle chapters explain how wet-lab work turns biology into data and how computational pipelines shape that data into usable results. The later chapters move into reporting, product design, and the cross-functional trust required to make the whole system reliable.
+
+By the end, the microbiome report should no longer look like a single dashboard. It should look like the final surface of a connected system.

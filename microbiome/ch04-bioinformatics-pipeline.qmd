@@ -1,0 +1,62 @@
+# The Bioinformatics Pipeline
+
+The bioinformatics pipeline is where raw sequencing output becomes structured biological interpretation.
+
+This is the most invisible part of the user experience. A person opening a report may see percentages, categories, scores, or plain-language explanations. Behind those outputs is a series of computational decisions: what to keep, what to discard, what to compare against, and what to report.
+
+The pipeline is not just code. It is scientific judgment encoded into repeatable steps.
+
+## Raw reads
+
+Raw reads are the starting point. They represent sequencing output before the system has decided which parts are usable.
+
+At this stage, the data may include low-quality reads, artifacts, adapters, ambiguous segments, or other noise. Treating raw reads as final evidence would be irresponsible. The first job of the pipeline is to create a cleaner input for analysis while preserving enough traceability to explain what changed.
+
+## Filtering
+
+Filtering removes or flags reads that do not meet the pipeline's criteria. These criteria may consider quality scores, length, contamination indicators, or other technical properties.
+
+Filtering is powerful because it improves reliability. It is also consequential because it changes the data that moves forward. A pipeline should make filtering rules explicit, versioned, and testable.
+
+## Classification
+
+Classification compares processed reads against reference data to infer what organisms may be present. The result depends on the quality of the reads, the reference database, and the classification method.
+
+This is where many users imagine the system simply "finds bacteria." In practice, classification is a matching and inference problem. The pipeline has to handle uncertainty, similarity between organisms, incomplete reference coverage, and thresholds for confidence.
+
+## Thresholds and noise
+
+Not every detected signal should become a user-facing result. Some signals may be too weak, too uncertain, or too likely to be noise. Thresholds help the system decide what is meaningful enough to show.
+
+Thresholds are product decisions as much as technical decisions. If thresholds are too permissive, the report may overstate weak signals. If they are too strict, the report may hide useful information. The system has to balance clarity, caution, and scientific responsibility.
+
+## Versioning
+
+Pipelines change. Reference databases update. Classification methods improve. Filtering rules may be refined. These changes can alter results.
+
+That makes versioning essential. A report should be tied to the pipeline version, database version, and interpretation logic used to produce it. Without versioning, it becomes difficult to explain why two reports differ or reproduce a past result.
+
+## Pipeline infographic
+
+The core pipeline can be represented as a simple flow:
+
+1. Raw sequencing output
+2. File validation
+3. Read quality checks
+4. Filtering and cleanup
+5. Classification against reference data
+6. Abundance or presence calculations
+7. Interpretation rules
+8. Report-ready outputs
+
+This flow is a simplification, but it helps reveal the system shape. The report is not generated directly from the sample. It is generated after a sequence of transformations.
+
+## Chapter close
+
+The bioinformatics pipeline turns complexity into structured results, but it must not erase uncertainty. Its job is to preserve enough scientific nuance while producing outputs that the rest of the product can responsibly explain.
+
+## Fact-check notes
+
+- Microbiome bioinformatics pipelines typically include read quality control, filtering, classification, and report-oriented summarization. <!-- needs-source -->
+- Reference database choice and version can influence classification results. <!-- needs-source -->
+- Thresholding choices affect which signals become visible to end users. <!-- needs-source -->

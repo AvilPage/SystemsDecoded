@@ -1,0 +1,51 @@
+# From Material to Data
+
+At some point in the workflow, the sample crosses a threshold.
+
+It stops being only physical material and becomes data: instrument output, files, identifiers, quality metrics, and processing records. This transition is easy to underestimate because the final product hides it. Users see an interpreted report. Teams inside the system see a chain of conversions.
+
+The work of this chapter is to follow that conversion.
+
+## Sequencing as translation
+
+Sequencing is a translation step. Biological material is processed by instruments that produce digital signals. Those signals are then converted into files that software can inspect, filter, and classify.
+
+The instrument does not produce "answers." It produces readings. The difference matters. A reading still has to be assessed for quality, connected to the correct sample, and interpreted in context.
+
+## Long-read platforms
+
+Long-read sequencing platforms can produce longer fragments of genetic information than short-read approaches. In microbiome analysis, longer reads can help with certain kinds of taxonomic resolution, but the value depends on the platform, protocol, database, and analysis pipeline.
+
+For a user, the platform is usually invisible. For the system, it shapes what kind of data exists, what errors are likely, and what the pipeline must be designed to handle.
+
+## Files, metadata, and identity
+
+Once sequencing output exists, the sample is represented by files and metadata. A file may hold reads. Metadata may describe the sample, run, instrument, protocol, processing time, and quality checks.
+
+Identity is critical here. A file is useful only if the system knows what sample it came from and what happened to it. The sample ID, run ID, file paths, processing version, and status records become the digital chain of custody.
+
+## Failed runs and retries
+
+Real pipelines include failure. A run can fail quality checks. A sample can produce too little usable material. A control can look wrong. A file can be incomplete. A batch can need review before release.
+
+A mature system does not pretend these cases are rare edge conditions. It defines how they are detected, who reviews them, what gets repeated, and how the final state is recorded.
+
+Retries are not an embarrassment. They are part of responsible production.
+
+## From signal to readiness
+
+Before analysis can produce user-facing meaning, the system has to decide whether the data is ready. That decision may include file completeness, read quality, sample-level metrics, control review, and successful handoff to the next pipeline stage.
+
+This is the point where biology, instrumentation, and operations become software inputs.
+
+## Chapter close
+
+The transition from material to data is not a single button press. It is a controlled handoff between lab processes and digital systems.
+
+By the end of this stage, the sample is no longer just a tube. It is a structured set of files, records, and quality signals that the next system can process.
+
+## Fact-check notes
+
+- Sequencing instruments produce digital outputs that require downstream quality assessment and analysis. <!-- needs-source -->
+- Run failures, low-yield samples, and reruns are normal operational cases in production laboratory workflows. <!-- needs-source -->
+- Metadata and sample identifiers are necessary for traceability across lab and computational systems. <!-- needs-source -->

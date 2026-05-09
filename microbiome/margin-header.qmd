@@ -1,0 +1,4 @@
+<a class="sd-book-cover-link" href="images/mb.png" aria-label="Open Microbiome book cover">
+  <img class="sd-book-cover" src="images/mb.png" alt="Microbiome: From Wet Lab to Web App book cover">
+</a>
+

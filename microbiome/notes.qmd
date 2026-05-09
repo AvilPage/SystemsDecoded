@@ -1,0 +1,56 @@
+# Sample Kit
+
+
+
+## Act 1 — Setup: The wet lab reality
+
+
+In this world, quality is built before analysis begins. Team members move through prep routines that look procedural on the surface, but each step protects the integrity of everything downstream.
+
+The question driving this act is simple: what has to go right in the physical lab so digital outputs can later be trusted?
+
+### Development notes
+
+- Sample collection tube
+- Preservative
+- Other collection-kit components
+- Logistics and turnaround time
+- DNA extraction
+- Automation and scalability
+- Sequencing on long-read platforms
+- Bioinformatics pipeline infographic
+- Interpretation, reporting, and validation
+
+## Act 2 — Discovery: From material to data
+
+Once prep is complete, biology becomes signals, and signals become files. This is where the story crosses a threshold: the sample is no longer just physical matter, it is now interpretable data.
+
+But this is not a straight line. There are checks, failed runs, retries, and interpretation choices. Behind each clean chart in a final report is a less visible layer of judgment: what to filter, what to flag, what to treat as noise, and what to surface as meaningful.
+
+This act reveals the tension between complexity and clarity. The system must preserve scientific nuance while preparing information that a non-specialist can actually use.
+
+## Act 3 — Resolution: From data to report
+
+The pipeline converges in product form: a report that translates technical output into readable insights. Engineers and science teams align on structure, language, and thresholds so the report is both understandable and responsible.
+
+The web app is not just a display layer. It is the final interpretation surface where lab quality, analysis logic, and communication design meet the user.
+
+What looked like a simple dashboard now reads differently: each metric reflects many upstream decisions, controls, and trade-offs.
+
+## Close
+
+From wet lab gloves to web UI components, this workflow is one continuous story of trust.
+
+The chapter closes on a simple idea: useful health technology is not built in one place. It is built across benches, pipelines, and product teams, one verified step at a time.
+
+## Fact-check notes
+
+- Typical microbiome processing workflows include sample intake, controlled lab prep, sequencing, computational analysis, and user-facing report generation. <!-- needs-source -->
+- Contamination control and chain-of-custody practices materially affect downstream data reliability. <!-- needs-source -->
+- Failed runs and reruns are a normal part of real-world lab and data pipelines. <!-- needs-source -->
+- Filtering and thresholding choices can change how end users interpret microbiome findings. <!-- needs-source -->
+- Report UX decisions influence user trust and comprehension of scientific uncertainty. <!-- needs-source -->
+- Cross-functional collaboration between lab, bioinformatics, and product teams is required for production-grade reports. <!-- needs-source -->
+- Turnaround time constraints affect both lab operations and report delivery expectations. <!-- needs-source -->
+- Clear plain-language explanations improve user actionability compared with raw technical output alone. <!-- needs-source -->
+

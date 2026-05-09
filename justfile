@@ -1,0 +1,2 @@
+run:
+    ./preview.sh

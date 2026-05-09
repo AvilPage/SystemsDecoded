@@ -1,0 +1,19 @@
+# Resources
+
+## Production checklist
+
+- Create a trailer.
+- Create shorts for Instagram and YouTube.
+- Create blog posts.
+- Create marketing Instagram posts.
+- Upload to YouTube with timestamps.
+- Upload the main details to IMDb.
+
+## Editorial backlog
+
+- Add citations for each fact-check note across all chapters.
+- Capture visuals for sequencing hardware and lab workflows.
+- Convert pipeline notes into a polished infographic.
+- Expand the interpretation section with concrete report examples.
+- Add screenshots or wireframes for the web app interpretation chapter.
+- Decide whether `notes.qmd` should remain as private source notes or be removed after the draft stabilizes.

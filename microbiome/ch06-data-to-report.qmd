@@ -1,0 +1,56 @@
+# From Data to Report
+
+The report is where technical output becomes human-facing meaning.
+
+A pipeline can produce structured results, but users do not experience structured results directly. They experience language, charts, scores, explanations, recommendations, caveats, and visual hierarchy. The report is not a passive export. It is an interpretation layer.
+
+## Interpretation logic
+
+Interpretation logic decides how analysis outputs become report content. It may map organisms to categories, compare values to reference ranges, calculate scores, select explanatory text, or decide when a result should be hidden because confidence is too low.
+
+This logic should be explicit and reviewable. If the report says something is "high," "low," "balanced," "diverse," or "needs attention," the system should be able to explain how that label was assigned.
+
+## Scientific uncertainty
+
+Microbiome data can be complex and context-dependent. A responsible report should avoid pretending that every result is simple, final, or independently actionable.
+
+The reporting layer has to decide how to communicate uncertainty without overwhelming the reader. It can do this through careful wording, confidence indicators, explanatory notes, and clear boundaries around what the test can and cannot say.
+
+## Plain-language translation
+
+Plain language is not simplification for its own sake. It is a usability requirement.
+
+The report should translate technical concepts into language a user can understand while preserving the meaning of the underlying science. A good explanation helps the reader understand what was measured, what it may suggest, and what should not be inferred from it.
+
+## Review and validation
+
+Before report content reaches users, the system needs validation. Science teams may review interpretation rules. Product teams may review readability. Engineering teams may test that the correct data appears in the correct places. Quality teams may review edge cases and exception paths.
+
+Validation should include normal cases and uncomfortable cases:
+
+- Missing data
+- Low-confidence results
+- Failed or repeated processing
+- Conflicting signals
+- Unsupported recommendations
+- Unexpected combinations of values
+
+The goal is not only to make the report look correct when everything goes well. The goal is to make it behave responsibly when the data is messy.
+
+## Report generation
+
+Report generation is the final assembly step. The system combines user context, interpreted results, report templates, charts, explanatory copy, and status rules into a finished experience.
+
+This step should be reproducible. If a report is regenerated later, the team should know whether it used the same data, same rules, same text, and same versions.
+
+## Chapter close
+
+The report is where the system speaks to the user. That makes it one of the highest-responsibility surfaces in the whole workflow.
+
+Good reporting does not merely display data. It communicates what the system knows, what it does not know, and how the user should read the result.
+
+## Fact-check notes
+
+- User-facing health reports require interpretation layers that translate technical outputs into understandable explanations. <!-- needs-source -->
+- Report wording, thresholds, and visualization choices influence user understanding and trust. <!-- needs-source -->
+- Validation should cover edge cases, missing data, and low-confidence outputs before release. <!-- needs-source -->

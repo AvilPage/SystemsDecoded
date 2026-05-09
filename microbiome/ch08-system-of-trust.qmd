@@ -1,0 +1,54 @@
+# Continuous System of Trust
+
+From wet lab gloves to web UI components, the microbiome workflow is one continuous story of trust.
+
+The user sees a kit, a progress update, and a report. The organization sees a chain of teams, tools, checks, and decisions. The real system is the connection between those views.
+
+## Trust is cumulative
+
+Trust does not appear at the end of the workflow. It accumulates.
+
+The kit has to guide collection. Logistics has to protect the sample. Intake has to verify identity and condition. The lab has to control contamination and produce usable material. Sequencing has to generate files. The pipeline has to process those files responsibly. The database has to preserve traceability. The report has to explain results clearly. The web app has to present them honestly.
+
+No single team owns all of that. Every team owns part of the user's eventual confidence.
+
+## The hidden handoffs
+
+Most failures in complex systems happen at handoffs. A sample moves from user to courier, courier to lab, lab to sequencing, sequencing to files, files to pipeline, pipeline to database, database to report, report to interface, and interface to user understanding.
+
+Each handoff needs a contract. What is being passed? What does "ready" mean? What happens if something is missing? Who owns the exception?
+
+Good systems make those contracts explicit.
+
+## Useful health technology is cross-functional
+
+A microbiome report is not built in one place. It is built across benches, pipelines, databases, review meetings, product decisions, support workflows, and release processes.
+
+That cross-functional reality is easy to hide from users, but it is the main reason the final experience can feel simple. Simplicity at the surface usually means coordination underneath.
+
+## What the report really represents
+
+By the end of the journey, each visible metric represents a long chain of upstream work:
+
+- A sample that was collected and preserved
+- A kit that was identified and tracked
+- A lab process that produced usable material
+- A sequencing run that generated analyzable output
+- A pipeline that filtered and classified data
+- A database that preserved versions and context
+- An interpretation layer that mapped results to meaning
+- A web experience that communicated that meaning
+
+The dashboard is not the system. It is the system's final surface.
+
+## Closing thought
+
+Useful health technology is not built by making complexity disappear. It is built by deciding which complexity the user should never have to manage, which complexity must be explained, and which complexity must remain visible for trust.
+
+The microbiome test begins with a small kit at home. It ends with a report on a screen. In between is a production system that turns biological material into understandable information, one verified step at a time.
+
+## Fact-check notes
+
+- Production health-data workflows require coordination across operations, laboratory, software, product, and support teams. <!-- needs-source -->
+- Handoffs and exception paths are important reliability points in multi-stage systems. <!-- needs-source -->
+- User-facing simplicity often depends on significant hidden operational and technical coordination. <!-- needs-source -->

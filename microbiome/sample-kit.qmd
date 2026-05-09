@@ -1,0 +1,46 @@
+# Sample Kit
+
+The microbiome journey begins before the lab receives anything.
+
+It starts with a kit that has to make a messy biological task feel manageable for a non-specialist at home. The kit is a product, but it is also the first control point in the scientific workflow. If the collection experience is confusing, if the sample is unstable, or if the return process fails, every downstream system inherits the problem.
+
+The sample kit is where trust begins.
+
+## The collection tube
+
+The collection tube looks ordinary, but it carries several jobs at once. It must be easy enough for a user to handle, strong enough to survive shipping, and compatible with the lab process that follows. The tube is also part of the identity system: once labeled or barcoded, it becomes the physical anchor for the sample's chain of custody.
+
+A good tube design reduces ambiguity. The user should know where the sample goes, how much is enough, when the container is closed, and what must happen next. In a production system, these details are not cosmetic. They reduce invalid samples, support lab intake, and protect turnaround time.
+
+## Preservative and stability
+
+Microbiome testing depends on preserving biological material long enough for analysis. A sample may sit in a mailbox, a courier bag, or a receiving queue before it reaches controlled lab conditions. The preservative is part of the bridge between home collection and laboratory processing.
+
+This bridge has to handle real-world variation. Users collect samples at different times, in different environments, and with different levels of care. The system cannot assume perfect behavior. It has to be designed around recoverable mistakes and clearly marked failure conditions.
+
+## Kit components and instructions
+
+The kit includes more than a container. It needs instructions, packaging, return materials, identifiers, and often a way to register the kit before or after collection. Each component should answer a specific operational question:
+
+- What does the user need to do?
+- How does the system know whose sample this is?
+- How does the lab know whether the sample is valid?
+- How does the sample move safely from home to intake?
+
+The best instructions do not merely describe steps. They reduce hesitation. They make the correct path feel obvious, and they make common mistakes easier to avoid.
+
+## Logistics and turnaround time
+
+Once the kit leaves the user's hands, the test enters a logistics system. Shipping speed, return labels, weekend delays, lab receiving hours, and intake queues all affect the user's eventual experience.
+
+Turnaround time is not just a customer-support promise. It is a system constraint. If the business promises results in a certain number of days, the lab, data pipeline, report generation process, and support team all have to operate within that expectation.
+
+## Chain of custody
+
+The sample must remain identifiable and traceable without exposing unnecessary personal information. That requires a chain-of-custody design: identifiers on the kit, registration records, lab intake scans, processing timestamps, and status changes that connect the physical sample to its digital record.
+
+When this works, users see a simple status update. Behind that update is a record that lets the team answer harder questions: where is the sample, when was it received, what process step is it in, and whether anything unusual happened.
+
+## Chapter close
+
+The kit is the user's first interaction with the microbiome system. It also sets the quality boundary for everything that follows. A clean report starts with a collection experience that is simple for the user and precise enough for the lab.

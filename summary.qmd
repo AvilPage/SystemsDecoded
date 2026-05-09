@@ -1,0 +1,13 @@
+# Summary
+
+This book now acts as the shared home for the *Systems Decoded* episodes.
+
+Episode 1 already contains a developed story arc, while Episode 2 has been added as a placeholder chapter so the series structure is visible inside the book.
+
+As more episode material is written, the same pattern can be repeated:
+
+1. create or expand an episode folder,
+2. add chapter files for the overview, story, and resources,
+3. register those files in `_quarto.yml`.
+
+That keeps the TV-series concept, production notes, and long-form book version aligned in one place.

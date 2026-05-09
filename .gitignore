@@ -1,0 +1,20 @@
+# macOS metadata
+.DS_Store
+
+# JetBrains project settings
+.idea/
+*.iml
+
+# Quarto cache and temporary build outputs
+.quarto/
+_site/
+_book/
+docs/
+
+# Local render byproducts at repository root
+/index.log
+/index.tex
+
+
+/.quarto/
+**/*.quarto_ipynb

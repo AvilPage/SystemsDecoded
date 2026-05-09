@@ -1,0 +1,22 @@
+# Systems Decoded
+
+A collection of practical guides that explain complex systems in clear,
+story-driven language.
+
+## Published
+
+
+## Coming Soon
+
+```{=html}
+<div class="sd-home-volume-grid">
+  <a class="sd-home-volume-card" href="microbiome/">
+    <img class="sd-home-volume-thumb" src="microbiome/images/mb.png" alt="Microbiome Decoded: From Wet Lab to Web App book cover">
+    <span class="sd-home-volume-title">Microbiome Decoded: From Wet Lab to Web App</span>
+  </a>
+  <a class="sd-home-volume-card" href="mutual-funds/">
+    <img class="sd-home-volume-thumb" src="cover.png" alt="Mutual Funds Decoded book cover">
+    <span class="sd-home-volume-title">Mutual Funds Decoded</span>
+  </a>
+</div>
+```

@@ -1,0 +1,37 @@
+project:
+  type: book
+  output-dir: ../docs/mutual-funds
+
+book:
+  title: "Mutual Funds Decoded"
+  author: "Anand Reddy Pandikunta"
+  date: "4/17/2026"
+  navbar:
+    background: primary
+    foreground: light
+    left:
+      - text: "Home"
+        href: ../
+      - text: "Volumes"
+        menu:
+          - text: "1. Microbiome"
+            href: ../microbiome/
+          - text: "2. Mutual Funds"
+            href: ../mutual-funds/
+  chapters:
+    - index.qmd
+    - ch1-mutual-funds.qmd
+    - references.qmd
+
+bibliography: ../references.bib
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: ../styles.css
+    toc: true
+
+execute:
+  echo: false
